@@ -1,0 +1,48 @@
+{
+  "slug": "target-job-2-82b8f4d0e1f8",
+  "source_sha256": "82b8f4d0e1f8fa8806fde297768db9d7e9dc83d9967c18256525a8ced93c9e0a",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T03:02:21.766Z",
+  "raw_text": "Engineer I, Software Development\nAbout the Role:\nApply\nremote type\nHybrid\nlocations\nToronto, CAN\ntime type\nFull time\nposted on\nPosted 2 Days Ago\njob requisition id\n332917\nGrade Level (for internal use):\n08\nS&P Global Market Intelligence\nThe Role: Engineer I, Software Development\nThe location: Toronto 22 Adelaide Street West, (hybrid setting, 2 days pr week onsite)\nThe Team:\nEnterprise Solutions (ES) Technology is a powerful combination of world class people\nand businesses with a shared mission and legacy of evolving markets and delivering for\nthe most demanding customers in the world.\nWe are the catalyst to bring data, software, services, and expertise together to power the\nmarkets of the future.\n\nBuild a career within a global company as part of a growing team\nWork on products that fuel the global financial markets\nGrow and improve your skills by working on enterprise level products and new\ntechnologies\nHybrid working arrangements that fully support working from home and the\noffice\nDesign and implement applications and services.\nParticipate in system architecture and design decisions.\nContinuously improve development and testing best practices.\nInterpret and analyze business use-cases and translate feature requests into\ntechnical designs and development tasks.\nTake ownership of development tasks, participate in regular design and code\nreview meetings.\nDelivery focused and keen to participate in the successful implementation and\nevolution of technology products in close coordination with product managers\nand colleagues.\n+1 years of experience\nPython, Java/Scala\nFinancial Risk Analytics (FRA), as part of ES, delivers information-centric capital markets\nand risk solutions for trading desks and their risk business partners, supporting risk\nregulatory compliance. The UI products cover counterparty credit risk, xVA and market\nrisk for both Buy and Sell side firms.\nThis role is for a software developer within the FRA software engineering team, building\napplications, services, and working with databases/cloud.\nWhat’s In It For You\nResponsibilities and Impact:\nWhat We're Looking For:\nBasic Qualifications:\n\nExperience with relational or time series databases\nExperience using Restful API.\nLinux/Unix, Git\nUnderstanding of CI/CD pipelines\nExperience with Test frameworks (e.g. jest, jasmine, playwright)\nAgile and XP (Scrum, Kanban, TDD)\nAWS - CLI, Cloudfront, S3\nBachelor’s degree in Computer Science, Applied Mathematics, Engineering, or\na related discipline, or equivalent experience.\nRight to work requirements: This role is limited for candidates with indefinite right to\nwork within Canada.",
+  "posting": {
+    "title": "Engineer I, Software Development",
+    "company": "S&P Global Market Intelligence",
+    "location": "Toronto, Canada",
+    "remote_status": "hybrid",
+    "required_skills": [
+      "Python",
+      "Java or Scala",
+      "Experience with relational or time series databases",
+      "Experience using RESTful APIs",
+      "Linux/Unix",
+      "Git",
+      "Understanding of CI/CD pipelines",
+      "Experience with test frameworks (e.g., Jest, Jasmine, Playwright)",
+      "Agile and XP (Scrum, Kanban, TDD)",
+      "AWS (CLI, CloudFront, S3)"
+    ],
+    "preferred_skills": [],
+    "experience_level": "1+ years of experience",
+    "education": [
+      "Bachelor’s degree in Computer Science, Applied Mathematics, Engineering, or a related discipline, or equivalent experience"
+    ],
+    "salary": null,
+    "responsibilities": [
+      "Design and implement applications and services.",
+      "Participate in system architecture and design decisions.",
+      "Continuously improve development and testing best practices.",
+      "Interpret and analyze business use cases and translate feature requests into technical designs and development tasks.",
+      "Take ownership of development tasks and participate in regular design and code review meetings.",
+      "Coordinate with product managers and colleagues on the successful implementation and evolution of technology products.",
+      "Build applications and services and work with databases and cloud technologies."
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Delivery-focused",
+      "Ownership",
+      "Continuous improvement",
+      "Collaboration"
+    ]
+  }
+}

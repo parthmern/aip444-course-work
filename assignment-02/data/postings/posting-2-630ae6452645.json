@@ -1,0 +1,64 @@
+{
+  "slug": "posting-2-630ae6452645",
+  "source_sha256": "630ae6452645cf49a11b62c4cfe510079baf996c1129eb90d9515a90e3e18144",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:19:46.482Z",
+  "raw_text": "Software Developer (New or Recent Graduate)\nTranslates user needs into technical specifications by understanding,\nconceptualizing, and facilitating technical requirements from user.\nAnalyzes, develops, tests, and implements new software programs, and\ndocumentation of entire software development life cycle execution.\nPerforms preventative and corrective maintenance, troubleshooting and fault\nrectification of system and core software components.\nEnsures that code/configurations adhere to the security, logging, error handling,\nand performance standards and non-functional requirements.\nEvaluates new technologies for fit with the program/system/eco-system and the\nassociated upstream and downstream impacts on process, data, and risk.\nFollows release management processes and standards, and applies version\ncontrols.\nAssists in interpreting and documentation of client requirements.\nhttps://dashboard.tsenta.com/dashboard/applications/db26324c-a5fe-4d73-9405-\na347c33aada8\nLocation: Toronto, ON, CAN\nApplication Deadline:\n11/24/2026\nAddress:\n100 King Street West\nJob Family Group:\nTechnology\nDrives the overall software development lifecycle including working across functional\nteams to transform requirements into features, managing development teams and\nprocesses, and conducting software testing and maintenance. Specific project areas of\nfocus includes translating user requirements into technical specifications, writing code\nand managing the preparation of design specifications. Supports system design,\nprovides advice on security requirements and debugs business systems and service\napplications. Applies deep knowledge of algorithms, data structures and programming\nlanguages to develop high quality technology applications and services - including tools,\nstandards, and relevant software platforms based on business requirements.\n\nFocus is primarily on business/group within BMO; may have broader,\nenterprise-wide focus.\nExercises judgment to identify, diagnose, and solve problems within given rules.\nWorks independently on a range of complex tasks, which may include unique\nsituations.\nBroader work or accountabilities may be assigned as needed.\nTake measured risks while protecting the bank by applying our Risk\nManagement Framework in the execution of your role, in line with our Risk\nCulture and within our approved Risk Appetite, making sound and risk informed\ndecisions that align to business strategy, protect assets, and adhere to\napplicable policy documents (Frameworks, Policies, Standards, Procedures and\nSupporting documents), laws and regulations.\nCreative thinking.\nBuilding and managing relationships.\nEmotional agility.\nQuality Assurance and Testing.\nCloud computing.\nMicroservices.\nTechnology Business Requirements Definition, Analysis and Mapping.\nAdaptability.\nLearning Agility.\nProgramming.\nApplications Integration.\nTest Driven Development.\nSystem Development Lifecycle.\nTroubleshooting.\nSystem and Technology Integration.\nVerbal & written communication skills.\nCollaboration & team skills.\nQualifications:\nFoundational level of proficiency:\nIntermediate level of proficiency:\n\nAnalytical and problem solving skills.\nData driven decision making.\nTypically between 1-3 years of relevant experience and post-secondary degree\nin related field of study or an equivalent combination of education and\nexperience.\nTechnical proficiency gained through education and/or business experience.\nSalary:\n$55,500.00 - $120,000.00\nPay Type:\nSalaried\nThe above represents BMO Financial Group’s pay range and type.\nSalaries will vary based on factors such as location, skills, experience, education, and\nqualifications for the role, and may include a commission structure. Salaries for part-time\nroles will be pro-rated based on number of hours regularly worked. For commission\nroles, the salary listed above represents BMO Financial Group’s expected target for the\nfirst year in this position.\nBMO Financial Group’s total compensation package will vary based on the pay type of\nthe position and may include performance-based incentives, discretionary bonuses, as\nwell as other perks and rewards. BMO also offers health insurance, tuition\nreimbursement, accident and life insurance, and retirement savings plans. To view more\ndetails of our benefits, please visit: https://jobs.bmo.com/global/en/Total-Rewards\nAbout Us\nAt BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life.\nIt calls on us to create lasting, positive change for our customers, our communities and\nour people. By working together, innovating and pushing boundaries, we transform lives\nand businesses, and power economic growth around the world.\nAs a member of the BMO team you are valued, respected and heard, and you have\nmore ways to grow and make an impact. We strive to help you make an impact from day\none – for yourself and our customers. We’ll support you with the tools and resources you\nneed to reach new milestones, as you help our customers reach theirs. From in-depth\ntraining and coaching, to manager support and network-building opportunities, we’ll help\nyou gain valuable experience, and broaden your skillset.\n\nTo find out more visit us at https://jobs.bmo.com/ca/en.\nBMO is committed to an inclusive, equitable and accessible workplace. By learning from\neach other’s differences, we gain strength through our people and our perspectives.\nAccommodations are available on request for candidates taking part in all aspects of the\nselection process. To request accommodation, please contact your recruiter.\nNote to Recruiters: BMO does not accept unsolicited resumes from any source other\nthan directly from a candidate. Any unsolicited resumes sent to BMO, directly or\nindirectly, will be considered BMO property. BMO will not pay a fee for any placement\nresulting from the receipt of an unsolicited resume. A recruiting agency must first have a\nvalid, written and fully executed agency agreement contract for service to submit\nresumes.",
+  "posting": {
+    "title": "Software Developer (New or Recent Graduate)",
+    "company": "BMO",
+    "location": "Toronto, ON, Canada",
+    "remote_status": "unspecified",
+    "required_skills": [
+      "Quality assurance and testing",
+      "Cloud computing",
+      "Microservices",
+      "Technology business requirements definition, analysis, and mapping",
+      "Programming",
+      "Applications integration",
+      "Test-driven development",
+      "System development lifecycle",
+      "Troubleshooting",
+      "System and technology integration",
+      "Verbal and written communication",
+      "Collaboration and teamwork",
+      "Analytical and problem-solving skills",
+      "Data-driven decision-making",
+      "Algorithms",
+      "Data structures"
+    ],
+    "preferred_skills": [],
+    "experience_level": "Typically 1–3 years of relevant experience",
+    "education": [
+      "Post-secondary degree in a related field of study, or an equivalent combination of education and experience"
+    ],
+    "salary": {
+      "minimum": 55500,
+      "maximum": 120000,
+      "currency": null,
+      "period": null,
+      "source_text": "$55,500.00 - $120,000.00; Pay Type: Salaried"
+    },
+    "responsibilities": [
+      "Translate user needs and client requirements into technical specifications.",
+      "Analyze, develop, test, implement, document, and maintain software through the software development lifecycle.",
+      "Perform preventative and corrective maintenance, troubleshooting, and fault rectification of systems and core software components.",
+      "Ensure code and configurations meet security, logging, error-handling, performance, and other non-functional standards.",
+      "Evaluate technologies and their impacts on processes, data, and risk.",
+      "Follow release management processes and standards, and apply version control.",
+      "Support system design, advise on security requirements, debug business systems and service applications, and prepare design specifications.",
+      "Work across functional teams on requirements, features, development, testing, and maintenance."
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Creative thinking",
+      "Building and managing relationships",
+      "Emotional agility",
+      "Adaptability",
+      "Learning agility",
+      "Risk-informed decision-making",
+      "Technical proficiency gained through education and/or business experience"
+    ]
+  }
+}

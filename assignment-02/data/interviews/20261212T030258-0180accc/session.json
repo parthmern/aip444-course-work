@@ -1,0 +1,26 @@
+{
+  "session_id": "20261212T030258-0180accc",
+  "target_slug": "target-job-2-82b8f4d0e1f8",
+  "started_at": "2026-12-12T03:02:58.054Z",
+  "ended_at": "2026-12-12T03:05:58.365Z",
+  "status": "completed",
+  "grading_status": "completed",
+  "stages": [
+    "resume",
+    "technical",
+    "behavioural"
+  ],
+  "reason": "The interview has covered resume experience, a role-relevant technical design question, and a behavioural example. End here without assigning a score.",
+  "model_turns": 7,
+  "cost": {
+    "usd": 0.00358309,
+    "estimated": false,
+    "llm_calls": 8,
+    "prompt_tokens": 67147,
+    "completion_tokens": 1302
+  },
+  "models": {
+    "interview": "openai/gpt-6-luna",
+    "grader": "openai/gpt-6-luna"
+  }
+}

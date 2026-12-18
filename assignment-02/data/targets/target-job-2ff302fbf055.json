@@ -1,0 +1,71 @@
+{
+  "slug": "target-job-2ff302fbf055",
+  "source_sha256": "2ff302fbf05568d14c366495186f5a98614b4162f081c9d56d5a334099190ea7",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:22:03.661Z",
+  "raw_text": "Establish \"best-in-class\" engineering for our services by ensuring that the\nservices and the components are well-defined, modularized, secure, reliable,\ndiagnosable, actively monitored and reusable.\nDesign, implement, test and deploy distributed software services across the\nfront end (Angular) and back end (.NET).\nUse Domain Driven Design to model the business domain to define boundaries\nof microservices.\nBring modern AI-assisted development practices into the team's day-to-day\nworkflow, including IDE-integrated AI tooling, to increase development speed\nand code quality.\nProvide strong influence on our front-end and back-end architecture.\nCollaborate with the UX team, working from Figma designs, to provide and\ndeliver a customer-centric user experience to our customers.\nCollaborate with other developers and departments to create a positive work\nenvironment and technical solutions that add to the growth of the company\nDegree in Computer Science, Computer Engineering, or a related field, or\nequivalent professional experience\nMinimum 4 years of professional software engineering experience\nStrong professional experience with C#, .NET, TypeScript\nStrong professional experience with Angular (component architecture, RxJS,\nstate management).\nSolid experience integrating FinOps and RevOps systems\nWe are looking for an Intermediate Full Stack Developer to join our Engineering team.\nYou'll build and connect the systems behind how we sell to, bill and support FabStation\ncustomers, integrating revenue and finance tools such as HubSpot and QuickBooks with\nour own services. You'll work across the stack in Angular and .NET, alongside our UX\nteam, other developers and teams across the company. The role combines building well-\nstructured, reliable services with bringing modern AI-assisted development into the\nteam's daily work. You'll have a strong voice in our front-end and back-end architecture\nand will own features end to end, from design through deployment.\nWHAT YOU'LL DO:\nWHAT WE’RE LOOKING FOR:\n\nSolid experience designing and implementing REST APIs\nSolid experience working with SQL databases (schema design and queries).\nHands-on experience using AI-assisted development tools day to day (e.g.\nClaude, Claude Code, or similar) and connecting AI tooling to your IDE to speed\nup coding, testing, and code review\nProactive and moving-fast approach to work\nPython, Node.js, Vercel\nAzure SQL Database, Azure Database for PostgreSQL, Supabase\nIntegrating with HubSpot, QuickBooks, and Zapier.\nDocker and Kubernetes\nAzure Cloud integration experience, especially PaaS.\nWorking knowledge of Figma (interpreting designs, working from component\nlibraries and design specs).\nComfort integrating AI/LLM APIs or AI-powered features into applications.\nExperience with MCP (Model Context Protocol) or other agentic/IDE-integration\ntooling.\nCompetitive salary: $80,000-90,000 CAD\nComprehensive benefits package – Medical, Dental, & Vision\nPaid sick/personal days annually\n$2,000 CAD tech stipend after 1-year of employment\nFully remote work environment\nCompany-wide holiday week closure over Christmas paid by the company\nNICE TO HAVES:\nWHAT WE OFFER:\nThank you to all applicants. Only shortlisted applicants will be contacted, and everyone\nwe interview will hear back from us on the outcome.",
+  "posting": {
+    "title": "Intermediate Full Stack Developer",
+    "company": "FabStation",
+    "location": null,
+    "remote_status": "remote",
+    "required_skills": [
+      "C#",
+      ".NET",
+      "TypeScript",
+      "Angular, including component architecture, RxJS, and state management",
+      "REST API design and implementation",
+      "SQL databases, including schema design and queries",
+      "FinOps and RevOps systems integration",
+      "Day-to-day use of AI-assisted development tools, including IDE-integrated tooling"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Node.js",
+      "Vercel",
+      "Azure SQL Database",
+      "Azure Database for PostgreSQL",
+      "Supabase",
+      "HubSpot, QuickBooks, and Zapier integration",
+      "Docker",
+      "Kubernetes",
+      "Azure Cloud integration, especially PaaS",
+      "Figma, including interpreting designs, component libraries, and design specifications",
+      "Integrating AI/LLM APIs or AI-powered features into applications",
+      "MCP (Model Context Protocol) or other agentic/IDE-integration tooling"
+    ],
+    "experience_level": "Intermediate; minimum 4 years of professional software engineering experience",
+    "education": [
+      "Degree in Computer Science, Computer Engineering, or a related field, or equivalent professional experience"
+    ],
+    "salary": {
+      "minimum": 80000,
+      "maximum": 90000,
+      "currency": "CAD",
+      "period": null,
+      "source_text": "Competitive salary: $80,000-90,000 CAD"
+    },
+    "responsibilities": [
+      "Design, implement, test, and deploy distributed software services across Angular front ends and .NET back ends.",
+      "Model business domains using Domain Driven Design to define microservice boundaries.",
+      "Build and connect systems used to sell to, bill, and support FabStation customers, including revenue and finance tools such as HubSpot and QuickBooks.",
+      "Establish well-defined, modular, secure, reliable, diagnosable, actively monitored, and reusable services and components.",
+      "Bring AI-assisted development practices and IDE-integrated AI tooling into the team's day-to-day workflow.",
+      "Influence front-end and back-end architecture and own features end to end, from design through deployment.",
+      "Collaborate with the UX team using Figma designs to deliver a customer-centric user experience.",
+      "Collaborate with developers and other departments to create a positive work environment and technical solutions that support company growth."
+    ],
+    "interview_process": [
+      "Only shortlisted applicants will be contacted.",
+      "Everyone interviewed will hear back about the outcome."
+    ],
+    "technical_assessments": [],
+    "competencies": [
+      "Proactive, fast-moving approach to work",
+      "Collaboration",
+      "Customer-centricity",
+      "Architectural influence",
+      "Focus on code quality and development speed"
+    ]
+  }
+}

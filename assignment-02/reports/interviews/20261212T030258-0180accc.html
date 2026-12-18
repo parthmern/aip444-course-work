@@ -1,0 +1,377 @@
+<!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+        <title>Interview review — Engineer I, Software Development · S&amp;P Global Market Intelligence</title>
+        <style>
+:root {
+  color-scheme: light;
+  --ink: #14243a;
+  --muted: #526277;
+  --accent: #24645b;
+  --line: #dce4ea;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f2f5f7;
+  color: var(--ink);
+  font:
+    16px/1.65 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 36px 24px 70px;
+}
+header {
+  background: var(--ink);
+  color: #fff;
+  padding: 35px;
+  border-radius: 18px;
+  margin-bottom: 26px;
+}
+h1 {
+  font-size: 2.2rem;
+  margin: 4px 0 10px;
+  line-height: 1.2;
+}
+h2 {
+  font-size: 1.5rem;
+}
+header p {
+  color: #cbd9e7;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.metric,
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+.metric strong {
+  display: block;
+  font-size: 1.7rem;
+  color: var(--accent);
+}
+.metric span,
+.meta {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  border-radius: 20px;
+  background: #edf4f2;
+  color: var(--accent);
+  padding: 3px 10px;
+  font-weight: 700;
+}
+.warning {
+  color: #8a321d;
+  background: #fff1e8;
+  padding: 12px;
+  border-radius: 8px;
+}
+.answer {
+  white-space: pre-wrap;
+  background: #f5f7fa;
+  padding: 15px;
+  border-left: 3px solid #a8bac8;
+  border-radius: 4px;
+}
+blockquote {
+  margin: 12px 0;
+  padding: 10px 16px;
+  border-left: 3px solid var(--accent);
+  background: #edf5f2;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+td,
+th {
+  padding: 9px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+p {
+  overflow-wrap: anywhere;
+}
+.practice li {
+  margin-bottom: 12px;
+}
+footer {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+@media (max-width: 600px) {
+  main {
+    padding: 16px;
+  }
+  header {
+    padding: 22px;
+  }
+  h1 {
+    font-size: 1.7rem;
+  }
+}
+@media print {
+  body {
+    background: white;
+  }
+  main {
+    padding: 0;
+  }
+  .card {
+    break-inside: avoid;
+  }
+  header {
+    border-radius: 0;
+  }
+}
+</style>
+      </head>
+      <body>
+        <main>
+          <header>
+            <div class="eyebrow">Interview Coach / Session review</div>
+            <h1>Engineer I, Software Development · S&amp;P Global Market Intelligence</h1>
+            <p>2026-12-12T03:02:58.054Z · completed · 20261212T030258-0180accc</p>
+            <p>
+              Stages: resume, technical, behavioural<br>
+              OpenRouter reported session cost including grading: $0.003583 USD
+              · 8 LLM calls
+            </p>
+          </header>
+
+          <h2>Session summary</h2>
+          <div class="metrics">
+      <div class="metric">
+        <span>specificity</span>
+        <strong>4.33/5</strong>
+        <span>3 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>structure</span>
+        <strong>4.33/5</strong>
+        <span>3 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>technical accuracy</span>
+        <strong>4.50/5</strong>
+        <span>2 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>relevance</span>
+        <strong>4.67/5</strong>
+        <span>3 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>evidence</span>
+        <strong>3.67/5</strong>
+        <span>3 scored exchanges</span>
+      </div>
+    </div>
+          
+          
+    <section class="card practice">
+      <h2>What to practice</h2>
+      <p><strong>Top strength:</strong> The paginated-jobs design was especially strong: it connected API validation and date semantics with stable cursor pagination, indexing considerations, query-plan verification, and targeted tests.</p>
+      <p><strong>Top weakness:</strong> Some answers stop short of demonstrating outcomes or verification in a concrete instance; the service and collaboration examples would be stronger with specific checks or results.</p>
+      <ol><li>Prepare a concise walkthrough of the Scheduler handler, including one actual validation or failure case and how you tested it.</li>
+<li>Practice explaining cursor pagination with a small example, including the descending-order cursor condition and how data changes between requests affect results.</li>
+<li>For collaboration stories, finish with a concrete handoff or integration check and its observed outcome.</li></ol>
+    </section>
+  
+
+          <h2>Question review</h2>
+          
+    <section class="card">
+      <span class="badge">resume · q1</span>
+      <p><strong>Main question:</strong> At Citco, you describe building asynchronous Signatory and Scheduler services with Java, Kotlin, and Spring Boot. What did one of those services do, and what part of its design and implementation did you personally own?</p>
+<div class="answer"><strong>Candidate:</strong> At Citco, I contributed to the asynchronous Signatory and Scheduler services, which supported background job processing and communication between services. We used Java, Kotlin, and Spring Boot for these services. My contribution was backend service development within a system containing multiple services and frontend applications.</div>
+<p><strong>Follow-up:</strong> Can you be more specific about a component or task you personally implemented in one of those services, and a design decision you made?</p>
+<div class="answer"><strong>Candidate:</strong> I implemented a background-job handler in the Scheduler service using Spring Boot. It validated incoming job data, called the relevant business logic, and handled processing failures. One design decision was to separate the job-handling code from the business logic. This kept scheduling concerns independent from the actual operation and made the business logic easier to test without running the scheduler</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>3/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>I implemented a background-job handler in the Scheduler service using Spring Boot. It validated incoming job data, called the relevant business logic, and handled processing failures.</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> Explain one concrete validation or failure-handling behavior, and how you tested it. The answer identifies your contribution and design rationale, but does not show what happened in a specific case or how you verified the result.</p>
+      
+    
+    </section>
+  
+
+    <section class="card">
+      <span class="badge">technical · q2</span>
+      <p><strong>Main question:</strong> In the Citco work, you designed PostgreSQL schemas and built REST services. Suppose a service needs to expose a paginated list of jobs filtered by status and date range. How would you design the REST endpoint and database query, and what would you consider for validation, performance, and testing?</p>
+<div class="answer"><strong>Candidate:</strong> I’d expose GET /jobs with optional status, from, to, limit, and cursor parameters. I’d validate status against allowed values, require timestamps with explicit time zones, check that from is earlier than to, and cap the page size at 100. The date filter would include from and exclude to to avoid overlapping boundaries. I’d use a parameterized PostgreSQL query ordered by created_at DESC, id DESC, with cursor pagination based on both fields so jobs sharing a timestamp are handled consistently. Fetching one extra row would tell me whether to return a next cursor. For performance, I’d consider an index on (status, created_at DESC, id DESC) and verify the query plan with realistic data; queries without a status filter may need a separate index. Tests would cover invalid inputs, date boundaries, empty results, identical timestamps, pagination without duplicates on an unchanged dataset, and authorization so users only see jobs they’re allowed to access</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>5/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>5/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>5/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>5/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>4/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>I’d use a parameterized PostgreSQL query ordered by created_at DESC, id DESC, with cursor pagination based on both fields so jobs sharing a timestamp are handled consistently.</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> This is a clear and technically detailed design. To make it even stronger, briefly show the cursor comparison for descending order and explain how you would handle records changing between page requests; your tests explicitly cover an unchanged dataset.</p>
+      
+    
+    </section>
+  
+
+    <section class="card">
+      <span class="badge">behavioural · q3</span>
+      <p><strong>Main question:</strong> This role involves taking ownership and coordinating with product managers and colleagues. Tell me about a real example at Citco or in one of your projects where you coordinated with someone else to clarify or deliver a feature. What was your role, and how did you handle a disagreement, dependency, or handoff?</p>
+<div class="answer"><strong>Candidate:</strong> While developing a React feature at Citco, I coordinated with a backend colleague to clarify the API contract. My responsibility was implementing the interface and connecting it to the service. We initially had different assumptions about how missing data and validation errors would be returned. I brought concrete examples of the UI states we needed, and we agreed on the response fields and error format. I documented those decisions, implemented the frontend handling, and checked the integration with my colleague before the handoff. This helped us resolve the dependency through a shared agreement</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>N/A</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>5/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>4/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>I brought concrete examples of the UI states we needed, and we agreed on the response fields and error format.</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> The example explains the disagreement and your role well. Add a concrete result, such as what the agreed contract enabled or how you confirmed the handoff worked, without claiming an outcome you did not measure.</p>
+      
+      <p class="meta">
+        Probe P6: Cross-functional collaboration and code-review experience are not specifically described (Talking point).
+        Identify a real example from Citco or a project involving coordination, feedback, or a handoff. Explain your own role and how the interaction affected the work. If you have not participated in code reviews or cross-functional work, state that rather than implying experience.
+      </p>
+    
+    
+    </section>
+  
+
+          <footer>
+            Scores support practice; they are not hiring predictions.
+            N/A values are excluded from averages. Company research may be incomplete.
+            Suggested practice is future work.
+          </footer>
+        </main>
+      </body>
+    </html>
+  

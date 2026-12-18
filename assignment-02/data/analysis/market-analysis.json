@@ -1,0 +1,313 @@
+{
+  "posting_ids": [
+    "posting-1-805a7c356b3f",
+    "posting-2-630ae6452645",
+    "posting-3-9beb508d8605",
+    "posting-4-27c14705b46f",
+    "posting-5-d013155f5a4a",
+    "posting-6-a07a0c53f94b",
+    "posting-7-f4d7ea45de27",
+    "posting-8-57f3d035d3d6"
+  ],
+  "skills": [
+    {
+      "item": "RESTful APIs, web APIs, or application integrations are emphasized; some postings specify API design or development, while others describe integration experience more broadly.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Automated testing or quality assurance is emphasized, including unit and integration testing in several postings.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Cloud development or cloud computing is called out; AWS is specified in some postings, while others allow a cloud environment or platform generally.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Microservices are explicitly listed as a skill.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605"
+      ]
+    },
+    {
+      "item": "Java and Spring or Spring Boot are specified in the required skills.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-3-9beb508d8605",
+        "posting-6-a07a0c53f94b"
+      ]
+    },
+    {
+      "item": "Relational databases are listed, sometimes alongside NoSQL options; specific database technologies vary by posting.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Git or other version-control workflows are specified in required skills.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "AI-assisted development is explicitly included in required skills or described as part of the role's work.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-4-27c14705b46f",
+        "posting-5-d013155f5a4a",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Security or secure coding is an explicit skill or engineering standard.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Some roles list additional technologies or domain skills as preferred rather than required, including PostgreSQL, AWS, React, Kubernetes, healthcare interoperability, and aviation-domain knowledge.",
+      "posting_ids": [
+        "posting-4-27c14705b46f",
+        "posting-6-a07a0c53f94b",
+        "posting-7-f4d7ea45de27",
+        "posting-8-57f3d035d3d6"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "item": "Several postings specify roughly two or more years of relevant or professional software development experience; stated ranges and definitions vary.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "The BMO posting describes a new or recent graduate role and typically asks for 1–3 years of relevant experience.",
+      "posting_ids": [
+        "posting-2-630ae6452645"
+      ]
+    },
+    {
+      "item": "The Backend Engineer posting asks for intermediate-or-better skills, without specifying a number of years.",
+      "posting_ids": [
+        "posting-4-27c14705b46f"
+      ]
+    },
+    {
+      "item": "The application security role is open to all experience levels and asks for experience building and shipping production applications or products.",
+      "posting_ids": [
+        "posting-7-f4d7ea45de27"
+      ]
+    },
+    {
+      "item": "Production application or production-code experience is specifically mentioned, though the scope differs by role.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-7-f4d7ea45de27"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "item": "A degree or technical qualification in computer science, software engineering, or a related field is requested, with equivalent practical experience accepted in these postings.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "A related post-secondary degree or an equivalent combination of education and experience is specified.",
+      "posting_ids": [
+        "posting-2-630ae6452645"
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "item": "Develop, maintain, or deliver software and application features; the described scope ranges from full-stack product work to backend or security-focused engineering.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-7-f4d7ea45de27",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Work with APIs, integrations, or connected services, including designing, building, maintaining, or troubleshooting them.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Test, debug, troubleshoot, or maintain software quality; some postings explicitly include production incident investigation or root-cause analysis.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Collaborate with teammates or cross-functional partners, with several postings naming product, design, QA, or business partners.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Participate in peer code reviews, technical discussions, or knowledge sharing.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b"
+      ]
+    },
+    {
+      "item": "Apply security practices or help identify and address security risks; the Render role is specifically focused on application security.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-4-27c14705b46f",
+        "posting-6-a07a0c53f94b",
+        "posting-7-f4d7ea45de27",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Support software delivery processes, such as CI/CD, release management, deployment, or production readiness.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-8-57f3d035d3d6"
+      ]
+    }
+  ],
+  "competencies": [
+    {
+      "item": "Problem-solving, analytical thinking, or sound technical judgment.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b"
+      ]
+    },
+    {
+      "item": "Communication and collaboration, including explaining technical concepts or working with cross-functional teams.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-3-9beb508d8605",
+        "posting-4-27c14705b46f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Ownership, accountability, or ability to take work through delivery.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-7-f4d7ea45de27",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Adaptability, curiosity, or willingness to learn and work through uncertainty.",
+      "posting_ids": [
+        "posting-2-630ae6452645",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-7-f4d7ea45de27",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Security judgment and responsible handling of risk are especially prominent in the application-security role and also appear in broader engineering postings.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-2-630ae6452645",
+        "posting-7-f4d7ea45de27",
+        "posting-8-57f3d035d3d6"
+      ]
+    },
+    {
+      "item": "Responsible AI use or AI fluency is highlighted in several postings, with expectations including reviewing and validating AI-assisted work or applying governance controls.",
+      "posting_ids": [
+        "posting-1-805a7c356b3f",
+        "posting-4-27c14705b46f",
+        "posting-5-d013155f5a4a",
+        "posting-6-a07a0c53f94b",
+        "posting-8-57f3d035d3d6"
+      ]
+    }
+  ],
+  "comparable_salaries": [],
+  "summary": "Across this sample of eight postings, software delivery, APIs and integrations, testing and troubleshooting, and collaboration recur. Several roles specify cloud development, databases, and secure engineering. Requirements differ substantially by specialization: examples include Java/Spring full-stack or backend roles, Shopify integrations, healthcare software, application security, and an AI-enabled digital platform. Experience ranges from a new-or-recent-graduate posting to an all-levels security role; degree requirements are listed in only some postings. AI-assisted development appears in multiple postings, but its stated status and expectations vary.",
+  "limitations": [
+    "This is a sample of eight postings and does not represent the entire job market.",
+    "Education information is absent from several postings; that absence does not establish that education or equivalent experience is unnecessary.",
+    "Experience levels, role scopes, locations, and remote-status details are missing or unspecified in some postings, so comparisons are limited.",
+    "Salary fields do not provide both an explicit currency and pay period together in any posting, so no comparable salary group can be reported. Missing salary details do not indicate that a role is unpaid or that compensation is not offered.",
+    "8 of 8 postings were excluded from salary comparisons because a salary amount, currency, or pay period was missing."
+  ]
+}

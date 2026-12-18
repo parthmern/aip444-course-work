@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-12T03:54:44.224Z","role":"system","stage":"resume","qid":null,"text":"Interview started","kind":"start"}
+{"timestamp":"2026-12-12T03:54:47.397Z","role":"system","stage":"resume","qid":null,"text":"OpenRouter connection failed after three attempts.","kind":"session_status"}

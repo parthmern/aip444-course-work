@@ -1,0 +1,236 @@
+{
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "Java",
+    "React.js",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "Context API",
+    "Redux",
+    "Recoil",
+    "WebSocket",
+    "Socket.io",
+    "NextAuth.js",
+    "ORMs",
+    "Prisma",
+    "Spring Boot",
+    "Spring Data JPA",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+    "Oracle",
+    "PostgreSQL",
+    "MongoDB",
+    "Git",
+    "GitHub",
+    "Postman",
+    "Jira",
+    "CI/CD pipelines",
+    "AWS EC2",
+    "AWS S3",
+    "AWS CloudFront",
+    "AWS Auto Scaling Groups",
+    "AWS ECR",
+    "AWS ECS",
+    "AWS Lambda",
+    "AWS IAM",
+    "AWS SNS",
+    "AWS CloudWatch",
+    "AWS Step Functions",
+    "Docker",
+    "Kubernetes",
+    "Cloudflare Workers",
+    "Jest",
+    "Supertest",
+    "Vitest",
+    "Cypress",
+    "Grafana",
+    "Grafana k6",
+    "Agile",
+    "Scrum",
+    "Automated testing",
+    "Linux",
+    "Bash scripting",
+    "Software Development Life Cycle (SDLC)",
+    "Object-oriented programming",
+    "Database management systems"
+  ],
+  "experience": [
+    {
+      "organization": "Citco Group Limited",
+      "role": "Software Developer Intern (Full stack: Java Spring Boot and MERN stack)",
+      "dates": "May 2025 – Present",
+      "responsibilities": [
+        "Developed responsive web applications using React.js, Redux Toolkit, and Bootstrap.",
+        "Implemented client-side routing and server-state management using TanStack Router and TanStack Query, and built user interfaces with Material UI.",
+        "Developed REST APIs and backend services using Hono and TypeScript, and designed PostgreSQL schemas and table relationships.",
+        "Worked in a Turborepo monorepo managing multiple microservices and frontend applications.",
+        "Integrated SOAP-based APIs with backend services, including Salesforce integration for enterprise data synchronization.",
+        "Built asynchronous Signatory and Scheduler services using Java, Kotlin, and Spring Boot for background job processing and inter-service communication.",
+        "Used Bash on Linux to automate creation of PostgreSQL Docker containers for integration testing.",
+        "Developed test scenarios and scripts, and performed frontend and backend testing, including data validation with Zod.",
+        "Worked with AWS Step Functions and Lambda to implement and orchestrate serverless workflows.",
+        "Configured and monitored AWS CloudWatch dashboards and alarms for application health, performance, and service failures.",
+        "Developed testing environments and pipelines for unit, integration, end-to-end, automated regression, and non-functional testing, including load, stress, spike, and soak testing using Grafana and k6."
+      ],
+      "achievements": [
+        "Reported a 40% decrease in regression testing time through testing and data-validation work."
+      ],
+      "technologies": [
+        "React.js",
+        "Redux Toolkit",
+        "Bootstrap",
+        "TanStack Router",
+        "TanStack Query",
+        "Material UI",
+        "Hono",
+        "TypeScript",
+        "PostgreSQL",
+        "Turborepo",
+        "SOAP",
+        "Salesforce",
+        "Java",
+        "Kotlin",
+        "Spring Boot",
+        "Bash",
+        "Linux",
+        "Docker",
+        "Zod",
+        "AWS Step Functions",
+        "AWS Lambda",
+        "AWS CloudWatch",
+        "Grafana",
+        "k6"
+      ]
+    }
+  ],
+  "education": [
+    "Seneca Polytechnic, Toronto, ON — Computer Programming and Analysis; GPA: 4.00/4.00; Dean’s Honor; expected graduation April 2027."
+  ],
+  "certifications_training": [],
+  "projects": [
+    {
+      "name": "Code Ladder Arena - Remote Code Execution Judge",
+      "description": "A remote code-execution judging platform with frontend, problem, evaluator, and WebSocket services.",
+      "technologies": [
+        "React.js",
+        "Express.js",
+        "Fastify",
+        "TypeScript",
+        "Socket.io",
+        "Redis",
+        "Docker",
+        "Recoil",
+        "Tailwind CSS",
+        "Firebase",
+        "MongoDB",
+        "Postman",
+        "GitHub Actions",
+        "AWS S3",
+        "AWS CloudFront",
+        "AWS EC2",
+        "NGINX",
+        "SSL",
+        "C++",
+        "Java",
+        "Python"
+      ],
+      "responsibilities": [
+        "Developed the frontend using React.js, Recoil, and Tailwind CSS, and deployed it on AWS S3 and CloudFront through CI/CD pipelines.",
+        "Built a problem service using Node.js and Express.js with MongoDB storage, and tested REST APIs using Postman.",
+        "Set up API monitoring and email notifications for service downtime or failures.",
+        "Created a TypeScript evaluator service that executes C++, Java, and Python code in Docker containers.",
+        "Implemented a WebSocket service using Socket.io for real-time updates.",
+        "Configured GitHub Actions CI/CD pipelines and deployed Dockerized microservices on AWS EC2 with NGINX as a reverse proxy and SSL."
+      ],
+      "achievements": [
+        "Reported that monitoring helped identify issues 30% faster.",
+        "Reported a 50% improvement in system security from executing code within Docker containers."
+      ]
+    },
+    {
+      "name": "CodeReplHatch – Cloud Sandbox (Replit-like MVP)",
+      "description": "A containerized sandbox platform that provisions isolated Node.js environments with real-time execution.",
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Hono",
+        "Express.js",
+        "Docker",
+        "Kubernetes",
+        "Helm",
+        "AWS S3",
+        "Socket.io",
+        "node-pty",
+        "NGINX"
+      ],
+      "responsibilities": [
+        "Built a platform that provisions isolated Node.js environments using Kubernetes pods.",
+        "Developed an initialization service with Hono and TypeScript to clone default templates from AWS S3 into user workspaces.",
+        "Implemented a runner service with Express, TypeScript, node-pty, and WebSockets for interactive pseudo-terminals.",
+        "Designed an orchestrator using Kubernetes and Helm to create a dedicated pod per session, with initialization and sidecar containers for S3 synchronization.",
+        "Integrated NGINX Ingress to expose runner and user Node.js servers, and isolated AWS S3 access in a sidecar container."
+      ],
+      "achievements": []
+    },
+    {
+      "name": "Microservices-Based Ride Booking System (MVP)",
+      "description": "A ride-booking backend using service discovery, real-time driver location tracking, and event-driven notifications.",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "JPA",
+        "MySQL",
+        "Flyway",
+        "Redis",
+        "Kafka",
+        "Eureka",
+        "WebSockets",
+        "SockJS",
+        "STOMP",
+        "Postman"
+      ],
+      "responsibilities": [
+        "Built a microservices-based ride-booking backend using Spring Boot and Eureka for service discovery.",
+        "Designed a location service using Redis Geospatial to track drivers and find nearby drivers within a 5 km radius.",
+        "Implemented Kafka-based event communication and WebSocket notifications using SockJS and STOMP for ride requests and driver responses.",
+        "Managed database persistence and schema migrations using MySQL and Flyway.",
+        "Validated REST APIs using Postman."
+      ],
+      "achievements": []
+    },
+    {
+      "name": "Study Notion - API-based EdTech Platform",
+      "description": "An EdTech platform with account security features, course purchasing, and responsive interfaces.",
+      "technologies": [
+        "React.js",
+        "Redux",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "NodeMailer",
+        "Razorpay",
+        "Tailwind CSS",
+        "Postman"
+      ],
+      "responsibilities": [
+        "Implemented authentication and authorization using JWT, secure cookies, hashed passwords, and role-based access control.",
+        "Added OTP verification using NodeMailer.",
+        "Integrated Razorpay for course purchases.",
+        "Implemented Redux state management and responsive Tailwind layouts for eight device types.",
+        "Converted key data points and tested REST APIs using Postman."
+      ],
+      "achievements": [
+        "Reported a 60% increase in overall account security from authentication and OTP features.",
+        "Reported a 70% improvement in user experience and a decrease in page load time following Redux implementation and optimization."
+      ]
+    }
+  ],
+  "accomplishments": [
+    "Graduated coursework GPA listed as 4.00/4.00 at Seneca Polytechnic.",
+    "Received Dean’s Honor at Seneca Polytechnic."
+  ]
+}

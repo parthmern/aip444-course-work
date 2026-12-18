@@ -1,0 +1,68 @@
+{
+  "slug": "posting-8-57f3d035d3d6",
+  "source_sha256": "57f3d035d3d6fb29fa8cef5ee031c137e1ec58fc1621aa1fd8caa8425d156236",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:20:17.175Z",
+  "raw_text": "Description\nFull Stack Developer - Digital Platform\nDesign, develop, test, deploy, and support full-stack applications using modern\nfront-end and back-end technologies.\nBuild event-driven and API-first solutions using Node.js, Python, RESTful APIs,\nOpenAPI/Swagger, messaging services, and established integration patterns.\nApply AI-assisted and agentic development practices across requirements\nanalysis, solution design, coding, testing, documentation, troubleshooting, and\noperational support.\nBeing part of Air Canada is to become part of an iconic Canadian symbol, recently\nranked the best Airline in North America. Let your career take flight by joining our diverse\nand vibrant team at the leading edge of passenger aviation.\nJoin Air Canada, an iconic Canadian brand at the forefront of aviation, as we continue to\nshape the next generation of digital solutions across the airline. With a strong focus on\ntechnology, innovation, and AI-enabled delivery, this is an exciting opportunity to build\nsolutions that make a meaningful impact on our operations and customers.\nWe’re looking for a curious and driven Full Stack Developer to design and deliver secure,\nscalable, and high-quality digital products. This role combines strong full-stack\nengineering fundamentals with modern AI-assisted and agentic development practices,\nusing technologies such as Node.js, Python, AWS, and event-driven architectures to\naccelerate delivery across the software development lifecycle.\nAs part of an engineering team, you’ll work closely with business, product, architecture,\nand engineering teams to understand real-world challenges and rapidly translate them\ninto practical, maintainable solutions. You’ll bring curiosity, sound judgement, and an\noutcome-oriented mindset while continuously exploring how emerging technologies,\nincluding Generative AI and agentic capabilities, can improve the way we design, build,\ntest, and operate software.\nLet your career take flight by joining a team that’s combining modern engineering and AI\nto build the next generation of digital solutions for aviation.\nResponsibilities:\n\nUse a practical Forward Deployed Engineer mindset by working closely with\nproduct and business teams, rapidly understanding operational needs, and\ntranslating them into scalable product capabilities.\nDevelop cloud-native solutions on AWS using fit-for-purpose services, secure\narchitecture patterns, infrastructure automation, and effective observability.\nCreate and maintain responsive user experiences using modern JavaScript or\nTypeScript frameworks such as React or Angular.\nDesign data models and data access patterns for relational and/or NoSQL\ndatabases, balancing performance, maintainability, integrity, and scalability.\nContribute to solution design, low-level technical design, technical\ndocumentation, and engineering decision records.\nWrite clean, reusable, well-tested code and participate actively in peer reviews,\nautomated testing, and continuous integration and delivery practices.\nIntegrate approved AI models, tools, or services into software products with\nappropriate security, privacy, human oversight, and responsible AI controls.\nCollaborate with Product Owners and cross-functional teams to refine backlogs,\nshape user stories, define acceptance criteria, and deliver incremental business\nvalue.\nInvestigate defects and operational issues, identify root causes, and implement\nsustainable fixes while supporting production reliability.\nContinuously evaluate emerging technologies and recommend pragmatic\nimprovements that simplify delivery and improve product outcomes.\nCommunicate technical concepts clearly to technical and non-technical\nstakeholders and contribute positively to team learning and delivery excellence.\nBachelor's degree in Computer Science, Software Engineering, a related\ndiscipline, or equivalent practical experience.\nMinimum 3 years of hands-on software development experience across front-\nend and back-end application layers.\nStrong experience with Node.js and JavaScript/TypeScript; practical experience\nwith Python is required. Experience with Java or NestJS is an asset.\nQualifications\nRequired:\n\nExperience building modern web applications using React, Angular, or a\ncomparable framework.\nHands-on experience with AWS services and cloud-native application\ndevelopment. Exposure to Docker, Kubernetes, and infrastructure automation is\npreferred.\nStrong understanding of event-driven architecture, RESTful APIs,\nOpenAPI/Swagger, asynchronous processing, and enterprise integration\npatterns.\nExperience with relational databases such as PostgreSQL or MySQL and/or\nNoSQL technologies such as MongoDB, DynamoDB, or Cassandra.\nSolid data modelling understanding, including entity relationships, schema\ndesign, data integrity, indexing, and performance considerations.\nPractical understanding of AI concepts, Generative AI, large language models,\nAI-assisted coding tools, and agentic development workflows.\nExperience with automated testing, Git-based development, CI/CD, secure\ncoding practices, logging, monitoring, and production support.\nExperience working in Agile product teams with backlog refinement, sprint\nplanning, and cross-functional collaboration.\nStrong communication, curiosity, judgement, and common sense, with the\nability to learn quickly and work effectively through ambiguity.\nDemonstrate punctuality and dependability to support overall team success in a\nfast-paced environment.\nExperience applying AI-assisted development tools in an enterprise\nenvironment with governance, privacy, security, and intellectual property\ncontrols.\nExperience integrating AI models or agentic capabilities into production\napplications.\nKnowledge of airline operations, maintenance and engineering, airport, crew,\ncustomer, or other aviation domains.\nAWS certification or relevant training in cloud architecture, software\ndevelopment, data, security, or AI.\nAssets:\nPersonal Attributes:\n\nKeen and curious, with a strong desire to understand the problem before\nselecting a solution.\nUses sound judgement and common sense to balance speed, simplicity, risk,\nand long-term maintainability.\nProduct-minded and outcome-focused, with a willingness to work closely with\nusers and business partners.\nComfortable experimenting, learning, and adapting while maintaining\nengineering discipline.\nCollaborative, accountable, and able to communicate clearly with both technical\nand non-technical stakeholders.\nConditions of Employment:\nCandidates must be eligible to work in the country of interest at the time any offer of\nemployment is made and are responsible for obtaining any required work permits, visas,\nor other authorizations necessary for employment. Prior to their start date, candidates\nwill also need to provide proof of their eligibility to work in the country of interest.",
+  "posting": {
+    "title": "Full Stack Developer - Digital Platform",
+    "company": "Air Canada",
+    "location": null,
+    "remote_status": "unspecified",
+    "required_skills": [
+      "Node.js",
+      "JavaScript/TypeScript",
+      "Python",
+      "React, Angular, or a comparable front-end framework",
+      "AWS and cloud-native application development",
+      "Event-driven architecture",
+      "RESTful APIs",
+      "OpenAPI/Swagger",
+      "Asynchronous processing",
+      "Enterprise integration patterns",
+      "Relational databases such as PostgreSQL or MySQL and/or NoSQL databases such as MongoDB, DynamoDB, or Cassandra",
+      "Data modelling, schema design, data integrity, indexing, and performance considerations",
+      "AI concepts, Generative AI, large language models, AI-assisted coding tools, and agentic development workflows",
+      "Automated testing, Git-based development, CI/CD, secure coding, logging, monitoring, and production support",
+      "Agile product team practices, including backlog refinement and sprint planning",
+      "AI-assisted development in an enterprise environment with governance, privacy, security, and intellectual property controls",
+      "Integration of AI models or agentic capabilities into production applications"
+    ],
+    "preferred_skills": [
+      "Java or NestJS",
+      "Exposure to Docker, Kubernetes, and infrastructure automation",
+      "Knowledge of airline operations, maintenance and engineering, airport, crew, customer, or other aviation domains",
+      "AWS certification or relevant training in cloud architecture, software development, data, security, or AI"
+    ],
+    "experience_level": "Minimum 3 years of hands-on software development experience across front-end and back-end application layers",
+    "education": [
+      "Bachelor's degree in Computer Science, Software Engineering, or a related discipline, or equivalent practical experience"
+    ],
+    "salary": null,
+    "responsibilities": [
+      "Work closely with product and business teams to understand operational needs and translate them into scalable product capabilities.",
+      "Develop cloud-native solutions on AWS using fit-for-purpose services, secure architecture patterns, infrastructure automation, and observability.",
+      "Create and maintain responsive user experiences using modern JavaScript or TypeScript frameworks such as React or Angular.",
+      "Design data models and data access patterns for relational and/or NoSQL databases.",
+      "Contribute to solution design, low-level technical design, technical documentation, and engineering decision records.",
+      "Write clean, reusable, well-tested code and participate in peer reviews, automated testing, and CI/CD.",
+      "Integrate approved AI models, tools, or services into products with appropriate security, privacy, human oversight, and responsible AI controls.",
+      "Collaborate with Product Owners and cross-functional teams to refine backlogs, shape user stories, define acceptance criteria, and deliver incremental business value.",
+      "Investigate defects and operational issues, identify root causes, implement sustainable fixes, and support production reliability.",
+      "Evaluate emerging technologies and recommend pragmatic improvements to delivery and product outcomes.",
+      "Communicate technical concepts to technical and non-technical stakeholders and contribute to team learning and delivery excellence."
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Curiosity and desire to understand problems before selecting solutions",
+      "Sound judgement and common sense in balancing speed, simplicity, risk, and maintainability",
+      "Product-minded and outcome-focused approach",
+      "Ability to experiment, learn, and adapt while maintaining engineering discipline",
+      "Collaboration and accountability",
+      "Clear communication with technical and non-technical stakeholders",
+      "Ability to learn quickly and work effectively through ambiguity",
+      "Punctuality and dependability"
+    ]
+  }
+}

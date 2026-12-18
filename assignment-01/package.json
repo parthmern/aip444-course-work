@@ -1,0 +1,25 @@
+{
+  "name": "aip444-assignment-01-ai-code-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "review": "dist/review.js"
+  },
+  "scripts": {
+    "review": "tsx src/review.ts",
+    "build": "tsc",
+    "eval": "npm run review -- --debug --file bad_code.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.5",
+    "openai": "^7.25.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

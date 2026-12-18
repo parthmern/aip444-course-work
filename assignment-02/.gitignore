@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+# input/
+node_modules/
+dist/
+logs/
+.coach.lock
+.preview/

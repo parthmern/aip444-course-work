@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.html
+
+# ignore this for review purpose
+!review-17-10-2026-22-27-34.html
+!review-18-10-2026-01-52-30.html

@@ -1,0 +1,59 @@
+{
+  "slug": "posting-5-d013155f5a4a",
+  "source_sha256": "d013155f5a4af4c40d91a4cdaec852ee66b3b642d333b5cb2d3c699c178396a7",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:19:59.962Z",
+  "raw_text": "Who will love this job\nA team player – you thrive off of collaborating with and supporting your peers,\nand enjoy working towards a shared goal\nA doer – you get things done, move quickly, and adapt to dynamic\nenvironments\nA problem solver – you think about the bigger picture, connect the dots, and\nefficiently resolve issues\nAn excellent communicator – you have a knack for explaining technical\nprocesses concisely (even to non-engineers), and are able to contribute to clear\ndocumentation for your technical work\nAn AI fluent engineer – you already use tools like Claude to move faster, and\nyou're excited to build on that experience\nWhat you’ll do\nhttps://dashboard.tsenta.com/dashboard/applications/83c5ef95-2b5f-4423-903b-\n9e09dce5d3e8\nGreenhouse is the first Orchestrated Hiring Ecosystem: a single place that brings the\nright person and the right role together at the right time. Our mission is to make hiring\nwork for everyone – so we go to great lengths to hire great people because we believe\nthat they’re the foundation of our success. At Greenhouse, you’ll join a team that\ncollaborates purposefully, fosters inclusivity, and communicates with transparency and\naccountability so we can achieve our mission.\nJoin us to do the best work of your career, solving meaningful problems with remarkable\nteams.\nGreenhouse is searching for a Software Engineer to join our team!\nAs a member of the Greenhouse Engineering team, you will actively contribute to a swift\nsoftware release cycle and drive the development of new products for our customers,\nhelping us make hiring work for everyone! You'll contribute to key projects, collaborate\nwith product and design, and partner with fellow engineers for pair programming while\nalso working independently to contribute code.\nLearn more about our engineering culture here!\n\nContribute across the entire software development lifecycle, including\nimplementation, delivery, and maintenance\nWork independently to contribute code and identify areas of refactoring and\ngain a strong understanding of the codebase\nWrite clean and efficient production code for the services that power\nGreenhouse\nCollaborate with other engineers and teams to deliver new features\nReview code from peers and provide constructive feedback\nAssist in maintaining and improving code quality by testing and debugging\nWork with Product Managers and Designers to understand requirements and\ncontribute to product development\nYou should have\n2+ years experience in contributing production code (required)\nExperience contributing to projects, helping drive them to completion (required)\nExperience with Ruby, C#, Java, or Python (Ruby preferred)\nDirect experience with AI and agentic software development (Claude code,\nCodex, etc)\nProficient understanding of Javascript or Typescript fundamentals, including\nReact\nExperience working in the full stack\nProficient understanding of architectural patterns\nREST/web development experience\nExperience partnering closely with Product and Design partners\nExperience with Rails, preferred\nExperience with authorization and permissions, a plus\nYour own unique talents! If you don’t meet 100% of the qualifications outlined\nabove, tell us why you’d be a great fit for this role in your cover letter\nApplicants must be legally eligible to work in Canada as of the start date chosen by the\nCompany. We are unable to support sponsorship at this time.\nFor purposes of processing or administering your employment relationship, personal\ninformation that you provide to the Company may be transferred to and accessed by an\naffiliate in the United States or elsewhere, or to agents and contractors (such as payroll\n\nWho we are\ncompanies, insurance companies, information technology consultants, etc.) that provide\nservices to the Company.\nThe national pay range for this role is $105,800 - $132,300 CAD. Individual\ncompensation will be commensurate with the candidate's experience and qualifications.\nCertain roles may be eligible for additional compensation, including stock option awards,\nbonuses, and merit increases. Additionally, certain roles have the opportunity to receive\nsales commissions that are based on the terms of the sales commission plan applicable\nto the role.\n#LI-MM1\nAt Greenhouse, we live by our mission through using our own product to help us hire the\nright person for the job, every time. We’re committed to designing and responsibly using\nAI tools to transform how we work while keeping people at the center. We are a remote-\nfirst company and have shared office spaces in New York City and Ireland, and optional\nco-working spaces that give us flexibility to do our best work anywhere. We take an\nactive role in our growth through a performance review program that’s committed to\nproviding actionable feedback, and a bonus structure that rewards great performance.\nWe believe that bringing together a variety of perspectives makes us a stronger\ncompany – and we nurture leaders who create an inclusive culture and invest into\nemployee resource groups that celebrate our differences and life experiences. We’re\nproud to have built an award-winning culture that’s been recognized as Fortune’s Best\nPlaces to Work and Inc.’s Best Workplaces multiple years in a row.\n–\nGreenhouse Software is an equal opportunity employer. All qualified applicants will\nreceive consideration for employment without regard to race, color, religion, sex\n(including pregnancy, sexual orientation, or gender identity), national origin, age,\ndisability, genetic information, veteran status, or any other characteristic protected by\napplicable local laws, regulations and ordinances. If you need assistance and/or a\nreasonable accommodation during the application process, reach out to\naccommodations@greenhouse.io.\nEmails about job opportunities at Greenhouse Software are only offered by employees\nwith @greenhouse.io email addresses. See this page on our website if you suspect a\n\nphishing scam.",
+  "posting": {
+    "title": "Software Engineer",
+    "company": "Greenhouse",
+    "location": "Canada",
+    "remote_status": "remote",
+    "required_skills": [
+      "2+ years of experience contributing production code",
+      "Experience contributing to projects and helping drive them to completion",
+      "Experience with Ruby, C#, Java, or Python",
+      "Direct experience with AI and agentic software development tools such as Claude Code or Codex",
+      "Proficient understanding of JavaScript or TypeScript fundamentals, including React",
+      "Experience working full stack",
+      "Proficient understanding of architectural patterns",
+      "REST/web development experience",
+      "Experience partnering closely with Product and Design"
+    ],
+    "preferred_skills": [
+      "Ruby",
+      "Rails",
+      "Experience with authorization and permissions"
+    ],
+    "experience_level": "2+ years",
+    "education": [],
+    "salary": {
+      "minimum": 105800,
+      "maximum": 132300,
+      "currency": "CAD",
+      "period": null,
+      "source_text": "The national pay range for this role is $105,800 - $132,300 CAD."
+    },
+    "responsibilities": [
+      "Contribute across the software development lifecycle, including implementation, delivery, and maintenance",
+      "Work independently on code, identify refactoring opportunities, and develop a strong understanding of the codebase",
+      "Write clean and efficient production code for Greenhouse services",
+      "Collaborate with engineers and other teams to deliver new features",
+      "Review peers’ code and provide constructive feedback",
+      "Help maintain and improve code quality through testing and debugging",
+      "Work with Product Managers and Designers to understand requirements and contribute to product development",
+      "Contribute to a swift software release cycle and develop new customer products"
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Teamwork and collaboration",
+      "Adaptability and ability to work quickly",
+      "Problem-solving and systems thinking",
+      "Clear communication, including explaining technical processes to non-engineers",
+      "Technical documentation",
+      "AI fluency",
+      "Inclusivity, transparency, and accountability"
+    ]
+  }
+}

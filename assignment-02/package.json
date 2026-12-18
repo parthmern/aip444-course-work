@@ -1,0 +1,37 @@
+{
+  "name": "aip444-assignment-02-interview-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "bin": {
+    "interview-coach": "dist/cli.js"
+  },
+  "scripts": {
+    "coach": "tsx src/cli.ts",
+    "start": "tsx src/cli.ts",
+    "analyze-market": "tsx src/cli.ts analyze-market",
+    "build-profile": "tsx src/cli.ts build-profile",
+    "target": "tsx src/cli.ts target",
+    "interview": "tsx src/cli.ts interview",
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-prompts.mjs",
+    "check-types": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write src scripts package.json tsconfig.json tsconfig.build.json .prettierrc.json",
+    "format:check": "prettier --check src scripts package.json tsconfig.json tsconfig.build.json .prettierrc.json"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.60.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

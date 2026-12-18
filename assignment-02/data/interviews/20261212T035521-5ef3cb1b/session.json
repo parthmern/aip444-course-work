@@ -1,0 +1,24 @@
+{
+  "session_id": "20261212T035521-5ef3cb1b",
+  "target_slug": "target-job-2-82b8f4d0e1f8",
+  "started_at": "2026-12-12T03:55:21.443Z",
+  "ended_at": "2026-12-12T03:55:56.991Z",
+  "status": "stopped",
+  "grading_status": "completed",
+  "stages": [
+    "resume"
+  ],
+  "reason": "Candidate stopped the interview.",
+  "model_turns": 2,
+  "cost": {
+    "usd": 0.00221556,
+    "estimated": false,
+    "llm_calls": 3,
+    "prompt_tokens": 22748,
+    "completion_tokens": 466
+  },
+  "models": {
+    "interview": "openai/gpt-6-luna",
+    "grader": "openai/gpt-6-luna"
+  }
+}

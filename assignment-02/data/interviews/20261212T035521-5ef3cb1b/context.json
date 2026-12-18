@@ -1,0 +1,526 @@
+{
+  "target": {
+    "slug": "target-job-2-82b8f4d0e1f8",
+    "source_sha256": "82b8f4d0e1f8fa8806fde297768db9d7e9dc83d9967c18256525a8ced93c9e0a",
+    "extraction_version": "posting-v1",
+    "extracted_at": "2026-12-12T03:02:21.766Z",
+    "raw_text": "Engineer I, Software Development\nAbout the Role:\nApply\nremote type\nHybrid\nlocations\nToronto, CAN\ntime type\nFull time\nposted on\nPosted 2 Days Ago\njob requisition id\n332917\nGrade Level (for internal use):\n08\nS&P Global Market Intelligence\nThe Role: Engineer I, Software Development\nThe location: Toronto 22 Adelaide Street West, (hybrid setting, 2 days pr week onsite)\nThe Team:\nEnterprise Solutions (ES) Technology is a powerful combination of world class people\nand businesses with a shared mission and legacy of evolving markets and delivering for\nthe most demanding customers in the world.\nWe are the catalyst to bring data, software, services, and expertise together to power the\nmarkets of the future.\n\nBuild a career within a global company as part of a growing team\nWork on products that fuel the global financial markets\nGrow and improve your skills by working on enterprise level products and new\ntechnologies\nHybrid working arrangements that fully support working from home and the\noffice\nDesign and implement applications and services.\nParticipate in system architecture and design decisions.\nContinuously improve development and testing best practices.\nInterpret and analyze business use-cases and translate feature requests into\ntechnical designs and development tasks.\nTake ownership of development tasks, participate in regular design and code\nreview meetings.\nDelivery focused and keen to participate in the successful implementation and\nevolution of technology products in close coordination with product managers\nand colleagues.\n+1 years of experience\nPython, Java/Scala\nFinancial Risk Analytics (FRA), as part of ES, delivers information-centric capital markets\nand risk solutions for trading desks and their risk business partners, supporting risk\nregulatory compliance. The UI products cover counterparty credit risk, xVA and market\nrisk for both Buy and Sell side firms.\nThis role is for a software developer within the FRA software engineering team, building\napplications, services, and working with databases/cloud.\nWhat’s In It For You\nResponsibilities and Impact:\nWhat We're Looking For:\nBasic Qualifications:\n\nExperience with relational or time series databases\nExperience using Restful API.\nLinux/Unix, Git\nUnderstanding of CI/CD pipelines\nExperience with Test frameworks (e.g. jest, jasmine, playwright)\nAgile and XP (Scrum, Kanban, TDD)\nAWS - CLI, Cloudfront, S3\nBachelor’s degree in Computer Science, Applied Mathematics, Engineering, or\na related discipline, or equivalent experience.\nRight to work requirements: This role is limited for candidates with indefinite right to\nwork within Canada.",
+    "posting": {
+      "title": "Engineer I, Software Development",
+      "company": "S&P Global Market Intelligence",
+      "location": "Toronto, Canada",
+      "remote_status": "hybrid",
+      "required_skills": [
+        "Python",
+        "Java or Scala",
+        "Experience with relational or time series databases",
+        "Experience using RESTful APIs",
+        "Linux/Unix",
+        "Git",
+        "Understanding of CI/CD pipelines",
+        "Experience with test frameworks (e.g., Jest, Jasmine, Playwright)",
+        "Agile and XP (Scrum, Kanban, TDD)",
+        "AWS (CLI, CloudFront, S3)"
+      ],
+      "preferred_skills": [],
+      "experience_level": "1+ years of experience",
+      "education": [
+        "Bachelor’s degree in Computer Science, Applied Mathematics, Engineering, or a related discipline, or equivalent experience"
+      ],
+      "salary": null,
+      "responsibilities": [
+        "Design and implement applications and services.",
+        "Participate in system architecture and design decisions.",
+        "Continuously improve development and testing best practices.",
+        "Interpret and analyze business use cases and translate feature requests into technical designs and development tasks.",
+        "Take ownership of development tasks and participate in regular design and code review meetings.",
+        "Coordinate with product managers and colleagues on the successful implementation and evolution of technology products.",
+        "Build applications and services and work with databases and cloud technologies."
+      ],
+      "interview_process": [],
+      "technical_assessments": [],
+      "competencies": [
+        "Delivery-focused",
+        "Ownership",
+        "Continuous improvement",
+        "Collaboration"
+      ]
+    }
+  },
+  "resume": {
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Context API",
+      "Redux",
+      "Recoil",
+      "WebSocket",
+      "Socket.io",
+      "NextAuth.js",
+      "ORMs",
+      "Prisma",
+      "Spring Boot",
+      "Spring Data JPA",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Oracle",
+      "PostgreSQL",
+      "MongoDB",
+      "Git",
+      "GitHub",
+      "Postman",
+      "Jira",
+      "CI/CD pipelines",
+      "AWS EC2",
+      "AWS S3",
+      "AWS CloudFront",
+      "AWS Auto Scaling Groups",
+      "AWS ECR",
+      "AWS ECS",
+      "AWS Lambda",
+      "AWS IAM",
+      "AWS SNS",
+      "AWS CloudWatch",
+      "AWS Step Functions",
+      "Docker",
+      "Kubernetes",
+      "Cloudflare Workers",
+      "Jest",
+      "Supertest",
+      "Vitest",
+      "Cypress",
+      "Grafana",
+      "Grafana k6",
+      "Agile",
+      "Scrum",
+      "Automated testing",
+      "Linux",
+      "Bash scripting",
+      "Software Development Life Cycle (SDLC)",
+      "Object-oriented programming",
+      "Database management systems"
+    ],
+    "experience": [
+      {
+        "organization": "Citco Group Limited",
+        "role": "Software Developer Intern (Full stack: Java Spring Boot and MERN stack)",
+        "dates": "May 2025 – Present",
+        "responsibilities": [
+          "Developed responsive web applications using React.js, Redux Toolkit, and Bootstrap.",
+          "Implemented client-side routing and server-state management using TanStack Router and TanStack Query, and built user interfaces with Material UI.",
+          "Developed REST APIs and backend services using Hono and TypeScript, and designed PostgreSQL schemas and table relationships.",
+          "Worked in a Turborepo monorepo managing multiple microservices and frontend applications.",
+          "Integrated SOAP-based APIs with backend services, including Salesforce integration for enterprise data synchronization.",
+          "Built asynchronous Signatory and Scheduler services using Java, Kotlin, and Spring Boot for background job processing and inter-service communication.",
+          "Used Bash on Linux to automate creation of PostgreSQL Docker containers for integration testing.",
+          "Developed test scenarios and scripts, and performed frontend and backend testing, including data validation with Zod.",
+          "Worked with AWS Step Functions and Lambda to implement and orchestrate serverless workflows.",
+          "Configured and monitored AWS CloudWatch dashboards and alarms for application health, performance, and service failures.",
+          "Developed testing environments and pipelines for unit, integration, end-to-end, automated regression, and non-functional testing, including load, stress, spike, and soak testing using Grafana and k6."
+        ],
+        "achievements": [
+          "Reported a 40% decrease in regression testing time through testing and data-validation work."
+        ],
+        "technologies": [
+          "React.js",
+          "Redux Toolkit",
+          "Bootstrap",
+          "TanStack Router",
+          "TanStack Query",
+          "Material UI",
+          "Hono",
+          "TypeScript",
+          "PostgreSQL",
+          "Turborepo",
+          "SOAP",
+          "Salesforce",
+          "Java",
+          "Kotlin",
+          "Spring Boot",
+          "Bash",
+          "Linux",
+          "Docker",
+          "Zod",
+          "AWS Step Functions",
+          "AWS Lambda",
+          "AWS CloudWatch",
+          "Grafana",
+          "k6"
+        ]
+      }
+    ],
+    "education": [
+      "Seneca Polytechnic, Toronto, ON — Computer Programming and Analysis; GPA: 4.00/4.00; Dean’s Honor; expected graduation April 2027."
+    ],
+    "certifications_training": [],
+    "projects": [
+      {
+        "name": "Code Ladder Arena - Remote Code Execution Judge",
+        "description": "A remote code-execution judging platform with frontend, problem, evaluator, and WebSocket services.",
+        "technologies": [
+          "React.js",
+          "Express.js",
+          "Fastify",
+          "TypeScript",
+          "Socket.io",
+          "Redis",
+          "Docker",
+          "Recoil",
+          "Tailwind CSS",
+          "Firebase",
+          "MongoDB",
+          "Postman",
+          "GitHub Actions",
+          "AWS S3",
+          "AWS CloudFront",
+          "AWS EC2",
+          "NGINX",
+          "SSL",
+          "C++",
+          "Java",
+          "Python"
+        ],
+        "responsibilities": [
+          "Developed the frontend using React.js, Recoil, and Tailwind CSS, and deployed it on AWS S3 and CloudFront through CI/CD pipelines.",
+          "Built a problem service using Node.js and Express.js with MongoDB storage, and tested REST APIs using Postman.",
+          "Set up API monitoring and email notifications for service downtime or failures.",
+          "Created a TypeScript evaluator service that executes C++, Java, and Python code in Docker containers.",
+          "Implemented a WebSocket service using Socket.io for real-time updates.",
+          "Configured GitHub Actions CI/CD pipelines and deployed Dockerized microservices on AWS EC2 with NGINX as a reverse proxy and SSL."
+        ],
+        "achievements": [
+          "Reported that monitoring helped identify issues 30% faster.",
+          "Reported a 50% improvement in system security from executing code within Docker containers."
+        ]
+      },
+      {
+        "name": "CodeReplHatch – Cloud Sandbox (Replit-like MVP)",
+        "description": "A containerized sandbox platform that provisions isolated Node.js environments with real-time execution.",
+        "technologies": [
+          "TypeScript",
+          "React",
+          "Hono",
+          "Express.js",
+          "Docker",
+          "Kubernetes",
+          "Helm",
+          "AWS S3",
+          "Socket.io",
+          "node-pty",
+          "NGINX"
+        ],
+        "responsibilities": [
+          "Built a platform that provisions isolated Node.js environments using Kubernetes pods.",
+          "Developed an initialization service with Hono and TypeScript to clone default templates from AWS S3 into user workspaces.",
+          "Implemented a runner service with Express, TypeScript, node-pty, and WebSockets for interactive pseudo-terminals.",
+          "Designed an orchestrator using Kubernetes and Helm to create a dedicated pod per session, with initialization and sidecar containers for S3 synchronization.",
+          "Integrated NGINX Ingress to expose runner and user Node.js servers, and isolated AWS S3 access in a sidecar container."
+        ],
+        "achievements": []
+      },
+      {
+        "name": "Microservices-Based Ride Booking System (MVP)",
+        "description": "A ride-booking backend using service discovery, real-time driver location tracking, and event-driven notifications.",
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "JPA",
+          "MySQL",
+          "Flyway",
+          "Redis",
+          "Kafka",
+          "Eureka",
+          "WebSockets",
+          "SockJS",
+          "STOMP",
+          "Postman"
+        ],
+        "responsibilities": [
+          "Built a microservices-based ride-booking backend using Spring Boot and Eureka for service discovery.",
+          "Designed a location service using Redis Geospatial to track drivers and find nearby drivers within a 5 km radius.",
+          "Implemented Kafka-based event communication and WebSocket notifications using SockJS and STOMP for ride requests and driver responses.",
+          "Managed database persistence and schema migrations using MySQL and Flyway.",
+          "Validated REST APIs using Postman."
+        ],
+        "achievements": []
+      },
+      {
+        "name": "Study Notion - API-based EdTech Platform",
+        "description": "An EdTech platform with account security features, course purchasing, and responsive interfaces.",
+        "technologies": [
+          "React.js",
+          "Redux",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "JWT",
+          "NodeMailer",
+          "Razorpay",
+          "Tailwind CSS",
+          "Postman"
+        ],
+        "responsibilities": [
+          "Implemented authentication and authorization using JWT, secure cookies, hashed passwords, and role-based access control.",
+          "Added OTP verification using NodeMailer.",
+          "Integrated Razorpay for course purchases.",
+          "Implemented Redux state management and responsive Tailwind layouts for eight device types.",
+          "Converted key data points and tested REST APIs using Postman."
+        ],
+        "achievements": [
+          "Reported a 60% increase in overall account security from authentication and OTP features.",
+          "Reported a 70% improvement in user experience and a decrease in page load time following Redux implementation and optimization."
+        ]
+      }
+    ],
+    "accomplishments": [
+      "Graduated coursework GPA listed as 4.00/4.00 at Seneca Polytechnic.",
+      "Received Dean’s Honor at Seneca Polytechnic."
+    ]
+  },
+  "probe_map": {
+    "strengths": [
+      {
+        "id": "S1",
+        "qualification": "Java and Spring Boot development",
+        "resume_evidence": "At Citco, built asynchronous Signatory and Scheduler services using Java, Kotlin, and Spring Boot. The ride-booking project also used Spring Boot, JPA, and Eureka.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-6-a07a0c53f94b"
+        ],
+        "story_prompt": "Use the Citco services or ride-booking backend: prepare to explain the design decisions, your specific contribution, a challenge you encountered, and the outcome."
+      },
+      {
+        "id": "S2",
+        "qualification": "REST API and backend service development",
+        "resume_evidence": "At Citco, developed backend services with Hono and TypeScript and designed PostgreSQL schemas. In Code Ladder Arena and Study Notion, built backend services and tested REST APIs.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-4-27c14705b46f",
+          "posting-5-d013155f5a4a",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use a specific API or service you built: describe its users or consumers, design choices, validation or testing, your contribution, and a problem you solved."
+      },
+      {
+        "id": "S3",
+        "qualification": "Full-stack JavaScript and TypeScript development",
+        "resume_evidence": "At Citco, developed React interfaces and TypeScript backend services. Projects include React frontends and Node.js/Express or Hono services, including Code Ladder Arena and Study Notion.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-5-d013155f5a4a",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Choose a feature spanning frontend and backend. Prepare to explain how you divided the work, handled state or data flow, what was difficult, and what you delivered."
+      },
+      {
+        "id": "S4",
+        "qualification": "Microservices and distributed service patterns",
+        "resume_evidence": "Worked in a Turborepo monorepo managing multiple microservices and frontend applications at Citco. Built microservices for the ride-booking project and separate services for Code Ladder Arena.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-3-9beb508d8605"
+        ],
+        "story_prompt": "Use the ride-booking project or a documented Citco service: explain service boundaries and communication, a tradeoff you considered, your role, and how you handled a failure or integration challenge."
+      },
+      {
+        "id": "S5",
+        "qualification": "Cloud development and deployment",
+        "resume_evidence": "At Citco, worked with AWS Lambda and Step Functions for serverless workflows and CloudWatch dashboards and alarms. Projects document deployments using AWS S3, CloudFront, and EC2, as well as Kubernetes-based sandbox environments.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-3-9beb508d8605",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Choose one documented AWS or Kubernetes example. Prepare to describe the architecture, your hands-on contribution, an operational or configuration challenge, and how you verified it worked."
+      },
+      {
+        "id": "S6",
+        "qualification": "Relational and NoSQL database experience",
+        "resume_evidence": "Designed PostgreSQL schemas and table relationships at Citco. Project experience includes MongoDB for Code Ladder Arena and Study Notion, and MySQL with Flyway for the ride-booking system.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-4-27c14705b46f",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Compare a relational and a NoSQL example you worked on. Explain the data-modeling decision, how the application used the data, your contribution, and any tradeoffs or issues."
+      },
+      {
+        "id": "S7",
+        "qualification": "Testing, quality, and reliability practices",
+        "resume_evidence": "At Citco, developed testing environments and pipelines for unit, integration, end-to-end, regression, and non-functional testing, including load, stress, spike, and soak tests using Grafana and k6. The resume reports a 40% decrease in regression testing time.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use the regression-testing work: explain the prior difficulty, what you personally changed, how you measured the reported time reduction, and what limits or caveats apply to that result."
+      },
+      {
+        "id": "S8",
+        "qualification": "CI/CD and version-control experience",
+        "resume_evidence": "Configured GitHub Actions CI/CD pipelines for Code Ladder Arena and deployed Dockerized services. The resume also lists Git and CI/CD pipelines among skills.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use the Code Ladder Arena pipeline: prepare to explain what it automated, how you diagnosed a pipeline or deployment issue if applicable, your contribution, and the resulting workflow."
+      },
+      {
+        "id": "S9",
+        "qualification": "Security-conscious implementation in projects",
+        "resume_evidence": "Code Ladder Arena runs submitted code in Docker containers. Study Notion documents JWT authentication, secure cookies, hashed passwords, role-based access control, and OTP verification.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-4-27c14705b46f",
+          "posting-6-a07a0c53f94b",
+          "posting-7-f4d7ea45de27",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use one authentication example and the code-execution project: explain the risk each design addressed, the controls you implemented, your contribution, and what limitations remained."
+      }
+    ],
+    "probes": [
+      {
+        "id": "P1",
+        "topic": "AI-assisted development tools or AI-related development practices are not documented",
+        "question": "Which AI-assisted development tools or AI-related features have you used, and how do you validate their output or manage risks?",
+        "resume_evidence": null,
+        "market_evidence": "AI-assisted development tools or AI-related practices are named in posting-1-805a7c356b3f, posting-4-27c14705b46f, posting-5-d013155f5a4a, posting-6-a07a0c53f94b, and posting-8-57f3d035d3d6.",
+        "preparation": "If you have used these tools, prepare a specific example and distinguish assistance from work you verified and completed yourself. If not, try a small, non-sensitive coding task with an AI tool, independently test its output, and document what it got wrong and how you checked it. Do not present the practice task as past work.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P2",
+        "topic": "Shopify development and integrations are not documented",
+        "question": "Have you built or maintained a Shopify app or integrated with Shopify APIs?",
+        "resume_evidence": null,
+        "market_evidence": "Shopify apps, APIs, and integrations are specified in posting-4-27c14705b46f.",
+        "preparation": "For roles targeting Shopify, complete a small practice integration using Shopify's development resources and prepare to explain authentication, API usage, and testing. If you have no prior experience, say so clearly and describe only related API work as transferable experience.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P3",
+        "topic": "Application security at scale is not established by the documented project security work",
+        "question": "What security work have you done across a production application or at scale, and how did you assess or monitor its effectiveness?",
+        "resume_evidence": "Project experience includes Docker-based execution of submitted code and authentication controls in Study Notion. The resume does not document operating application security at scale.",
+        "market_evidence": "Secure development is requested across posting-1-805a7c356b3f, posting-2-630ae6452645, posting-4-27c14705b46f, posting-6-a07a0c53f94b, posting-7-f4d7ea45de27, and posting-8-57f3d035d3d6; posting-7-f4d7ea45de27 specifically calls for application security at scale.",
+        "preparation": "Prepare an accurate explanation of the controls in the code-execution or authentication projects, including your personal role and limitations. For roles requiring security at scale, first study a focused threat-modeling and security-testing workflow and apply it to a project; do not equate project controls with scaled security operations.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P4",
+        "topic": "Production application ownership and production support are not clear from the resume",
+        "question": "Which applications have you supported in production, and can you describe an incident, root-cause investigation, or release you owned?",
+        "resume_evidence": "The resume documents deployment of Code Ladder Arena services to AWS EC2 and frontend assets to S3 and CloudFront, and monitoring setup. It does not specify production usage, production support, or incident ownership.",
+        "market_evidence": "Production software or web-product experience is emphasized in posting-1-805a7c356b3f, posting-5-d013155f5a4a, posting-6-a07a0c53f94b, and posting-7-f4d7ea45de27. Production troubleshooting and reliability are also recurring responsibilities in posting-1-805a7c356b3f, posting-2-630ae6452645, posting-3-9beb508d8605, posting-5-d013155f5a4a, posting-6-a07a0c53f94b, and posting-8-57f3d035d3d6.",
+        "preparation": "Clarify whether the deployed project served real users or was a project deployment, and prepare a truthful example of monitoring, troubleshooting, or deployment work. If you have no production-support example, state that directly and use the closest documented monitoring or testing example without calling it production incident experience.",
+        "triage": "Talking point",
+        "suggested_future_work": false
+      },
+      {
+        "id": "P5",
+        "topic": "Test-driven development is not documented",
+        "question": "Have you used a test-first workflow, writing a failing test before implementing a change?",
+        "resume_evidence": "The resume documents extensive automated testing, but does not specify test-driven development.",
+        "market_evidence": "Test-driven development is specifically mentioned in one posting; testing or quality assurance is requested in posting-1-805a7c356b3f, posting-2-630ae6452645, posting-6-a07a0c53f94b, and posting-8-57f3d035d3d6.",
+        "preparation": "Review an existing test and implementation you worked on to determine whether you used a test-first sequence. If you have not, practice the red-green-refactor loop on a small feature and be clear that it is new practice rather than prior experience.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P6",
+        "topic": "Cross-functional collaboration and code-review experience are not specifically described",
+        "question": "How have you worked with teammates or partners to review, clarify, and deliver a feature?",
+        "resume_evidence": "The resume documents work on frontend, backend, testing, and integration tasks, but does not specify code reviews or collaboration with product, design, QA, or other partners.",
+        "market_evidence": "Collaboration with engineers and cross-functional partners is requested across the postings. Code reviews are specifically mentioned in several postings, as reflected in the market summary.",
+        "preparation": "Identify a real example from Citco or a project involving coordination, feedback, or a handoff. Explain your own role and how the interaction affected the work. If you have not participated in code reviews or cross-functional work, state that rather than implying experience.",
+        "triage": "Talking point",
+        "suggested_future_work": false
+      }
+    ],
+    "unique_value": [
+      {
+        "value": "Combines frontend and backend development with hands-on cloud and containerized platform projects, including a remote code-execution judge and a Kubernetes-based interactive sandbox.",
+        "resume_evidence": "Code Ladder Arena includes a Docker-based evaluator, WebSocket service, and AWS deployments. CodeReplHatch provisions isolated Node.js environments with Kubernetes pods and interactive pseudo-terminals."
+      },
+      {
+        "value": "Has documented breadth in software testing, from automated regression through load, stress, spike, and soak testing, alongside service monitoring.",
+        "resume_evidence": "At Citco, developed testing environments and pipelines for unit, integration, end-to-end, regression, and non-functional testing using Grafana and k6, and configured CloudWatch dashboards and alarms."
+      },
+      {
+        "value": "Has experience across both Java/Spring services and JavaScript/TypeScript full-stack applications.",
+        "resume_evidence": "At Citco, worked with Java, Kotlin, and Spring Boot services as well as React, TypeScript, Hono, and PostgreSQL; projects also include Node.js services and Spring Boot microservices."
+      }
+    ],
+    "honesty_note": "Do not invent or exaggerate experience, responsibilities, achievements, or metrics. Treat reported resume metrics as claims to explain with their measurement and limitations. Distinguish project deployments and testing from production operation unless production use is confirmed. Suggested learning, practice, or implementation work in the probes has not yet been completed and must not be presented as past achievement."
+  },
+  "research": {
+    "findings": [
+      {
+        "topic": "Product/business context",
+        "finding": "A S&P Global Market Intelligence-hosted page on Cappitech says its SFTR solution supports uploading trade data and automatically enriching it with UTI and product details. This is a concrete example of a workflow/data product in the division’s portfolio, though it does not establish that the Toronto role works on this product.",
+        "source_url": "https://www.spglobal.com/marketintelligence/en/mi/products/cappitech-sftr-solution.html",
+        "source_type": "company statement",
+        "uncertainty": "Product-specific company page; no evidence ties this role or team to Cappitech."
+      },
+      {
+        "topic": "Reported interview process",
+        "finding": "A third-party interview-preparation page describes an S&P Global software engineer candidate account with stages including HR screening, a conversational senior-director interview, and technical rounds; it mentions practical programming, SQL, project deep-dives, and object-oriented design in its broader discussion.",
+        "source_url": "https://prachub.com/interview-guide/s-and-p-global-software-engineer-interview-questions-guide-2026",
+        "source_type": "third-party report",
+        "uncertainty": "Anecdotal and general to S&P Global software engineering; not confirmed as specific to S&P Global Market Intelligence, Toronto, this Engineer I role, or the current hiring process."
+      }
+    ],
+    "limitations": [
+      "Official careers and broad Market Intelligence pages returned access-denied results, so no dependable company-culture or current-development findings could be supported from the available search excerpts.",
+      "Search results did not verify which product/team this position supports or provide a confirmed interview process for the exact role.",
+      "The job posting itself lists relevant technologies and responsibilities, but company research alone cannot confirm they are used by any particular team."
+    ],
+    "status": "partial",
+    "researched_at": "2026-12-12T03:02:37.175Z",
+    "target_sha256": "82b8f4d0e1f8fa8806fde297768db9d7e9dc83d9967c18256525a8ced93c9e0a",
+    "searches": 5,
+    "model_turns": 6,
+    "source_urls": [
+      "https://7wdata.be/company/s-p-global-market-intelligence",
+      "https://akta.pro/company-profiles/0003o63/s-p-global-market-intelligence",
+      "https://baike.baidu.com/en/item/S%26P%20Global%20Market%20Intelligence/5232743",
+      "https://dataford.io/interview-guides/sandp-global/software-engineer",
+      "https://finance.yahoo.com/news/hardest-companies-interview-according-glassdoor-000957968.html",
+      "https://prachub.com/interview-guide/s-and-p-global-software-engineer-interview-questions-guide-2026",
+      "https://tracxn.com/d/insights/merger-acquisition-deals-brief/sp-global-acquires-with-intelligence/__iKFewH0CZOjmtPQ8WbsacxDe4IWOEiOjD-AXZDQz32o",
+      "https://wellfound.com/jobs/4969640-software-engineer-full-stack-react-typescript-java",
+      "https://www.spglobal.com/careers",
+      "https://www.spglobal.com/marketintelligence/en",
+      "https://www.spglobal.com/marketintelligence/en/mi/products/cappitech-sftr-solution.html",
+      "https://www.spglobal.com/marketintelligence/en/mi/products/data-explorers.html",
+      "https://www.spglobal.com/marketintelligence/en/news-insights/research/2022-global-private-equity-outlook",
+      "https://www.spglobal.com/marketintelligence/en/news-insights/research/canada-mining-by-the-numbers-2023",
+      "https://www.spglobal.com/marketintelligence/en/news-insights/research/mining-ma-in-2022-copper-targets-favored-over-gold",
+      "https://www.spglobal.com/marketintelligence/en/news-insights/research/us-insurance-technology-market-report-reversing-stock-declines",
+      "https://www.spglobal.com/marketintelligence/en/products/xpressfeed"
+    ]
+  }
+}

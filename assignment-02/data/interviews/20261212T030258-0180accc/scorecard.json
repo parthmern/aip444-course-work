@@ -1,0 +1,74 @@
+{
+  "exchanges": [
+    {
+      "qid": "q1",
+      "scores": {
+        "specificity": 4,
+        "structure": 4,
+        "technical_accuracy": 4,
+        "relevance": 4,
+        "evidence": 3
+      },
+      "evidence_quote": "I implemented a background-job handler in the Scheduler service using Spring Boot. It validated incoming job data, called the relevant business logic, and handled processing failures.",
+      "improvement": "Explain one concrete validation or failure-handling behavior, and how you tested it. The answer identifies your contribution and design rationale, but does not show what happened in a specific case or how you verified the result.",
+      "probe_ids": []
+    },
+    {
+      "qid": "q2",
+      "scores": {
+        "specificity": 5,
+        "structure": 5,
+        "technical_accuracy": 5,
+        "relevance": 5,
+        "evidence": 4
+      },
+      "evidence_quote": "I’d use a parameterized PostgreSQL query ordered by created_at DESC, id DESC, with cursor pagination based on both fields so jobs sharing a timestamp are handled consistently.",
+      "improvement": "This is a clear and technically detailed design. To make it even stronger, briefly show the cursor comparison for descending order and explain how you would handle records changing between page requests; your tests explicitly cover an unchanged dataset.",
+      "probe_ids": []
+    },
+    {
+      "qid": "q3",
+      "scores": {
+        "specificity": 4,
+        "structure": 4,
+        "technical_accuracy": null,
+        "relevance": 5,
+        "evidence": 4
+      },
+      "evidence_quote": "I brought concrete examples of the UI states we needed, and we agreed on the response fields and error format.",
+      "improvement": "The example explains the disagreement and your role well. Add a concrete result, such as what the agreed contract enabled or how you confirmed the handoff worked, without claiming an outcome you did not measure.",
+      "probe_ids": [
+        "P6"
+      ]
+    }
+  ],
+  "top_strength": "The paginated-jobs design was especially strong: it connected API validation and date semantics with stable cursor pagination, indexing considerations, query-plan verification, and targeted tests.",
+  "top_weakness": "Some answers stop short of demonstrating outcomes or verification in a concrete instance; the service and collaboration examples would be stronger with specific checks or results.",
+  "practice_items": [
+    "Prepare a concise walkthrough of the Scheduler handler, including one actual validation or failure case and how you tested it.",
+    "Practice explaining cursor pagination with a small example, including the descending-order cursor condition and how data changes between requests affect results.",
+    "For collaboration stories, finish with a concrete handoff or integration check and its observed outcome."
+  ],
+  "quote_validation": {
+    "q1": {
+      "valid": true,
+      "status": "verified"
+    },
+    "q2": {
+      "valid": true,
+      "status": "verified"
+    },
+    "q3": {
+      "valid": true,
+      "status": "verified"
+    }
+  },
+  "cost": {
+    "usd": 0.00358309,
+    "estimated": false,
+    "llm_calls": 8,
+    "prompt_tokens": 67147,
+    "completion_tokens": 1302
+  },
+  "grader_model": "openai/gpt-6-luna"
+}

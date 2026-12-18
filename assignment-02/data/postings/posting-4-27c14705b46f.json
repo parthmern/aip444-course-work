@@ -1,0 +1,52 @@
+{
+  "slug": "posting-4-27c14705b46f",
+  "source_sha256": "27c14705b46f492e40e75b7e221f45ca737b1d14cbd167833de7fb3437534c33",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:19:54.366Z",
+  "raw_text": "Backend Engineer\nBuild and maintain backend services, integrations and APIs, including large\nproject components, in PHP/Laravel or JS/Node.\nBreak work down into clear, actionable tasks and deliver it on time to a high\nstandard.\nWork with the Shopify Admin and Storefront APIs, webhooks and Shopify apps,\nand with clients' third-party systems such as ERP, OMS, PIM and POS.\nWrite clear software documentation and test steps, and use AI to check your\nbuild against ticket scope and acceptance criteria before QA, so your work\npasses first time.\nOwn the security of what you build: spot risks in your own work and propose\nhow to fix them.\nTake part in peer code reviews, give and take feedback well, and help\nteammates when they're stuck.\nManage your own work week to week with your Technical Lead, and flag\nblockers and gaps early.\nIntermediate or better skills in at least two major languages or frameworks;\nPHP/Laravel or JS/Node is required.\nA strong understanding of Shopify app development, APIs and tooling.\nExperience with relational databases (PostgreSQL preferred), queues and\nHTTP APIs; AWS is a plus.\nAt least one mid-market ecommerce project shipped, ideally in an agency or\nclient-services setting.\nA good grasp of the software development lifecycle, Git-based workflows and a\nticketing system such as Jira.\nStrong organizational and problem-solving skills, and clear writing. You can\nexplain a complicated system to teammates and get them on board.\nhttps://dashboard.tsenta.com/dashboard/applications/a3771440-15a2-4f4c-81e6-\n9abc2f048469\nWhat you'll do\nWhat you bring\n\nComfort with the unknown: you fill gaps on projects, justify your decisions, and\nare open to feedback.\nResponsible, hands-on use of AI coding tools. You review and validate every AI\noutput, never ship work you don't understand, and own all AI-assisted work you\ndeliver.\nNice to have: experience with data migrations, order management or product\ndata integrations; Shopify Functions or app extensions; React.\nCompetitive Healthcare with Dental & Vision\nRetirement savings plan with employer matching\nCompetitive PTO policy with paid time off at end of year\nFlexible working schedule\nRemote-first culture\nHome office stipend\nApple gear\nContinued education and personal development opportunities\nPERKS & BENEFITS\nWe are an Equal Opportunity employer. We do not discriminate in hiring on the basis of\nsex, gender identity, sexual orientation, race, color, religious creed, national origin,\nphysical or mental disability, protected veteran status, or any other characteristic\nprotected by federal, state, or local law.\nMeet Domaine, a global digital commerce and transformation partner for ambitious and\nbeloved brands. We are the world’s largest independent Shopify partner. We are also a\ngrowing team of strategists, designers, engineers and specialists who help brands\ndecide where to invest, build what comes next, and run it at scale across platforms,\nchannels and AI. As pioneers and not just participants in our industry, we are inspired to\nwrite, break, and re-write the rules for a new generation of commerce.\nThe Backend Engineer sits in our Engineering team and builds the integrations, apps\nand middleware that connect Shopify to the systems our clients run on. It contributes to\nnew implementations and ongoing retainers, delivering high-quality code efficiently. It\n\nworks alongside a Technical Lead and senior engineers who review the work and set the\ntechnical approach, and grows toward owning larger parts of our builds.\nThis role is open to candidates outside North America, in locations where Domaine can\nlegally employ, who can work U.S. Eastern Time hours.",
+  "posting": {
+    "title": "Backend Engineer",
+    "company": "Domaine",
+    "location": null,
+    "remote_status": "remote",
+    "required_skills": [
+      "Intermediate or better skills in at least two major languages or frameworks",
+      "PHP/Laravel or JavaScript/Node.js",
+      "Shopify app development, APIs, and tooling",
+      "Relational databases, queues, and HTTP APIs",
+      "Software development lifecycle",
+      "Git-based workflows",
+      "Ticketing systems such as Jira"
+    ],
+    "preferred_skills": [
+      "PostgreSQL",
+      "AWS",
+      "Data migrations",
+      "Order management or product data integrations",
+      "Shopify Functions or app extensions",
+      "React"
+    ],
+    "experience_level": "Intermediate or better",
+    "education": [],
+    "salary": null,
+    "responsibilities": [
+      "Build and maintain backend services, integrations, and APIs, including large project components, in PHP/Laravel or JavaScript/Node.js.",
+      "Break work into clear, actionable tasks and deliver it on time to a high standard.",
+      "Work with Shopify Admin and Storefront APIs, webhooks, Shopify apps, and clients' third-party systems such as ERP, OMS, PIM, and POS.",
+      "Write clear software documentation and test steps, and use AI to check work against ticket scope and acceptance criteria before QA.",
+      "Identify security risks in work and propose fixes.",
+      "Participate in peer code reviews, exchange feedback, and help teammates.",
+      "Manage work week to week with the Technical Lead and flag blockers and gaps early.",
+      "Build integrations, apps, and middleware connecting Shopify to clients' systems for new implementations and ongoing retainers."
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Strong organizational and problem-solving skills",
+      "Clear writing and ability to explain complicated systems to teammates",
+      "Comfort with unknowns, filling project gaps, justifying decisions, and openness to feedback",
+      "Responsible hands-on use of AI coding tools, including reviewing and validating outputs and taking ownership of AI-assisted work",
+      "Ability to work U.S. Eastern Time hours"
+    ]
+  }
+}

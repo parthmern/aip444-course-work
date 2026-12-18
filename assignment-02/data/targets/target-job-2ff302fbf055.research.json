@@ -1,0 +1,66 @@
+{
+  "status": "partial",
+  "researched_at": "2026-12-12T02:22:16.170Z",
+  "target_sha256": "2ff302fbf05568d14c366495186f5a98614b4162f081c9d56d5a334099190ea7",
+  "findings": [
+    {
+      "topic": "Business and product",
+      "finding": "FabStation describes FabStation-STEEL as a mixed-reality/BIM solution for steel fabricators. Its product information says it brings detailers’ 3D models into factory workflows and supports export of IFC files from Tekla Structures, SDS2, or Advanced Steel; its FAQ describes a subscription model priced per device.",
+      "source_url": "https://www.fabstation.com/products",
+      "source_type": "company statement",
+      "uncertainty": "Company product-page description; details may change over time."
+    },
+    {
+      "topic": "Customer and user context",
+      "finding": "The company frames the product as intended for fabrication-floor use, including shop-floor visualization and quality-control workflows, rather than solely desk-based use.",
+      "source_url": "https://www.fabstation.com/polesa",
+      "source_type": "company statement",
+      "uncertainty": "This is company marketing copy on a use-case page, not an independent evaluation."
+    },
+    {
+      "topic": "Recent development",
+      "finding": "A 2025 update page announced roadmap webinars for June 18–19, 2025, describing them as sessions about new features and the 2025 roadmap with Q&A.",
+      "source_url": "https://www.fabstation.com/may-update",
+      "source_type": "company statement",
+      "uncertainty": "The announcement is historical and does not establish what was ultimately released."
+    },
+    {
+      "topic": "Company recognition and growth",
+      "finding": "The Government of British Columbia's trade office reported that Eterio Realities, whose flagship product is FabStation, won a 2024 BC Export Award and was expanding its global reach.",
+      "source_url": "https://www.britishcolumbia.ca/news-stories/on-the-cutting-edge-of-steel-fabrication",
+      "source_type": "third-party report",
+      "uncertainty": "The report concerns parent/company Eterio Realities and gives limited detail about the award or expansion."
+    },
+    {
+      "topic": "Role context",
+      "finding": "A third-party remote-jobs listing describes a FabStation Intermediate Full Stack Developer role as building Angular and .NET RevOps systems and integrating HubSpot, QuickBooks, and internal services. This closely matches the supplied posting, but is not evidence of the actual hiring process.",
+      "source_url": "https://www.remoterocketship.com/ca/company/fabstation",
+      "source_type": "third-party report",
+      "uncertainty": "Job listing is third-party and may be stale or paraphrased; treat role wording as corroborative only."
+    }
+  ],
+  "limitations": [
+    "Search results did not provide a reliable, company-specific account of engineering culture or the actual interview stages. The supplied posting states only that shortlisted applicants are contacted and interviewed candidates will receive an outcome.",
+    "The company/product and customer information is largely company-authored marketing. Independent evidence about product performance was limited.",
+    "No verified company-specific interview accounts were found; do not infer coding rounds or process stages."
+  ],
+  "searches": 4,
+  "model_turns": 5,
+  "source_urls": [
+    "https://akta.pro/company-profiles/02m15y4/fabstation",
+    "https://builtin.com/company/fabstation",
+    "https://cn.britishcolumbia.ca/news-stories/on-the-cutting-edge-of-steel-fabrication",
+    "https://industrialmachinerydigest.com/directory/company/fabstation",
+    "https://www.britishcolumbia.ca/news-stories/on-the-cutting-edge-of-steel-fabrication",
+    "https://www.fabstation.com/about",
+    "https://www.fabstation.com/automating-structural-steel-layout",
+    "https://www.fabstation.com/hanwha",
+    "https://www.fabstation.com/may-update",
+    "https://www.fabstation.com/polesa",
+    "https://www.fabstation.com/products",
+    "https://www.fabstation.com/technology_shop_floor",
+    "https://www.remoterocketship.com/ca/company/fabstation",
+    "https://www.remoterocketship.com/company/fabstation",
+    "https://www.youtube.com/watch?v=0tJ7ZYFo3Ks"
+  ]
+}

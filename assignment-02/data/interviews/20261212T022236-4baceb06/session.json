@@ -1,0 +1,26 @@
+{
+  "session_id": "20261212T022236-4baceb06",
+  "target_slug": "target-job-2ff302fbf055",
+  "started_at": "2026-12-12T02:22:36.252Z",
+  "ended_at": "2026-12-12T02:32:37.448Z",
+  "status": "completed",
+  "grading_status": "completed",
+  "stages": [
+    "resume",
+    "technical",
+    "behavioural"
+  ],
+  "reason": "All three interview stages have been covered, including a resume-based service example, technical questions on integration design and AI-assisted development, and a cross-team Salesforce integration example.",
+  "model_turns": 12,
+  "cost": {
+    "usd": 0.00507567,
+    "estimated": false,
+    "llm_calls": 13,
+    "prompt_tokens": 118824,
+    "completion_tokens": 2349
+  },
+  "models": {
+    "interview": "openai/gpt-6-luna",
+    "grader": "openai/gpt-6-luna"
+  }
+}

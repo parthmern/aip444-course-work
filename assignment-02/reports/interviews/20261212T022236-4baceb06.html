@@ -1,0 +1,438 @@
+<!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+        <title>Interview review — Intermediate Full Stack Developer · FabStation</title>
+        <style>
+:root {
+  color-scheme: light;
+  --ink: #14243a;
+  --muted: #526277;
+  --accent: #24645b;
+  --line: #dce4ea;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f2f5f7;
+  color: var(--ink);
+  font:
+    16px/1.65 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 36px 24px 70px;
+}
+header {
+  background: var(--ink);
+  color: #fff;
+  padding: 35px;
+  border-radius: 18px;
+  margin-bottom: 26px;
+}
+h1 {
+  font-size: 2.2rem;
+  margin: 4px 0 10px;
+  line-height: 1.2;
+}
+h2 {
+  font-size: 1.5rem;
+}
+header p {
+  color: #cbd9e7;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.metric,
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+.metric strong {
+  display: block;
+  font-size: 1.7rem;
+  color: var(--accent);
+}
+.metric span,
+.meta {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  border-radius: 20px;
+  background: #edf4f2;
+  color: var(--accent);
+  padding: 3px 10px;
+  font-weight: 700;
+}
+.warning {
+  color: #8a321d;
+  background: #fff1e8;
+  padding: 12px;
+  border-radius: 8px;
+}
+.answer {
+  white-space: pre-wrap;
+  background: #f5f7fa;
+  padding: 15px;
+  border-left: 3px solid #a8bac8;
+  border-radius: 4px;
+}
+blockquote {
+  margin: 12px 0;
+  padding: 10px 16px;
+  border-left: 3px solid var(--accent);
+  background: #edf5f2;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+td,
+th {
+  padding: 9px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+p {
+  overflow-wrap: anywhere;
+}
+.practice li {
+  margin-bottom: 12px;
+}
+footer {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+@media (max-width: 600px) {
+  main {
+    padding: 16px;
+  }
+  header {
+    padding: 22px;
+  }
+  h1 {
+    font-size: 1.7rem;
+  }
+}
+@media print {
+  body {
+    background: white;
+  }
+  main {
+    padding: 0;
+  }
+  .card {
+    break-inside: avoid;
+  }
+  header {
+    border-radius: 0;
+  }
+}
+</style>
+      </head>
+      <body>
+        <main>
+          <header>
+            <div class="eyebrow">Interview Coach / Session review</div>
+            <h1>Intermediate Full Stack Developer · FabStation</h1>
+            <p>2026-12-12T02:22:36.252Z · completed · 20261212T022236-4baceb06</p>
+            <p>
+              Stages: resume, technical, behavioural<br>
+              OpenRouter reported session cost including grading: $0.005076 USD
+              · 13 LLM calls
+            </p>
+          </header>
+
+          <h2>Session summary</h2>
+          <div class="metrics">
+      <div class="metric">
+        <span>specificity</span>
+        <strong>3.00/5</strong>
+        <span>4 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>structure</span>
+        <strong>2.50/5</strong>
+        <span>4 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>technical accuracy</span>
+        <strong>2.50/5</strong>
+        <span>4 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>relevance</span>
+        <strong>4.00/5</strong>
+        <span>4 scored exchanges</span>
+      </div>
+    
+
+      <div class="metric">
+        <span>evidence</span>
+        <strong>2.75/5</strong>
+        <span>4 scored exchanges</span>
+      </div>
+    </div>
+          
+          
+    <section class="card practice">
+      <h2>What to practice</h2>
+      <p><strong>Top strength:</strong> You provided concrete examples from both the Scheduler service and Salesforce integration, including a production lock incident and a cross-team network restriction issue.</p>
+      <p><strong>Top weakness:</strong> Some technical explanations were incomplete or imprecise: the lock’s lifecycle was overstated, and the integration design did not clearly establish idempotency or conflict ownership.</p>
+      <ol><li>Practice explaining database row-lock lifecycle, transaction boundaries, and the specific recovery steps from the Scheduler incident.</li>
+<li>Prepare a concise integration-design walkthrough covering configured retries and dead-letter handling, durable idempotency, and a source-of-truth policy for conflicting updates.</li>
+<li>For AI-tool use and collaboration examples, use a clear task-action-validation-outcome structure and include one verifiable detail for each.</li></ol>
+    </section>
+  
+
+          <h2>Question review</h2>
+          
+    <section class="card">
+      <span class="badge">resume · q1</span>
+      <p><strong>Main question:</strong> At Citco, you developed asynchronous Signatory and Scheduler services using Java, Kotlin, and Spring Boot. What did one of those services do, what part did you personally implement, and what was a design decision you had to make?</p>
+<div class="answer"><strong>Candidate:</strong> sCHEDULAR service was picking things based on db row status so it was like queue based on db status and row lock, i used kotlin corrotines to manage the threads instead of java multithreading</div>
+<p><strong>Follow-up:</strong> How did the row-locking approach prevent two workers from handling the same item, and what tradeoff or failure case did you have to consider?</p>
+<div class="answer"><strong>Candidate:</strong> row lock generally aquires using the select for update so if some other code is trying to access that row then it won&#39;t be able to until and unless lock is relasesd. I can say that sometimes if application breaks when lock is aquires in middle then lock is always there and it won&#39;t be able to unlock that records lock for lifetime, we had similar issue in prod when on prem instance updated and it locked one record</div>
+<p><strong>Follow-up:</strong> What was done to recover the stuck row lock, and what did you personally do during that incident? If you weren’t involved in the recovery, please clarify.</p>
+<div class="answer"><strong>Candidate:</strong> so we has to find the lock id on that record and then we just manually unlock it so next time scehdular picked it up automatically</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>3/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>2/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>3/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>row lock generally aquires using the select for update so if some other code is trying to access that row then it won&#39;t be able to until and unless lock is relasesd. I can say that sometimes if application breaks when lock is aquires in middle then lock is always there and it won&#39;t be able to unlock that records lock for lifetime, we had similar issue in prod when on prem instance updated and it locked one record</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> The production incident is a useful concrete example, but clarify that a SELECT FOR UPDATE lock is generally held for the transaction and is released when the transaction or database session ends—not necessarily held for the record’s lifetime. Explain what the application did, how the stuck lock was identified, and what you personally did to recover it.</p>
+      
+    
+    </section>
+  
+
+    <section class="card">
+      <span class="badge">technical · q2</span>
+      <p><strong>Main question:</strong> This role emphasizes reliable REST services, SQL data modeling, and integrations between revenue and finance systems. Drawing on your PostgreSQL schema and REST API work at Citco, how would you design an integration service that syncs customer and billing data from an external system, including how you would handle retries and avoid duplicate updates?</p>
+<div class="answer"><strong>Candidate:</strong> this is good one we can use sqs queue techinque there from aws so we have queue and dequeue so if by defalt it fails 3 times then msg goes to dqueue then we can resume it anytime. for duplicate updates we can have hash of reqbody so that&#39;s one way to do it</div>
+<p><strong>Follow-up:</strong> How would you ensure the message is processed idempotently if the same event is delivered again, and how would you tell whether the external system or your service is the source of truth for conflicting updates?</p>
+<div class="answer"><strong>Candidate:</strong> i would might be having some db tables to have it, and i will be having some digest as well so end of the day i can send those newly added record inside of that table</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>2/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>2/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>2/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>3/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>2/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>this is good one we can use sqs queue techinque there from aws so we have queue and dequeue so if by defalt it fails 3 times then msg goes to dqueue then we can resume it anytime. for duplicate updates we can have hash of reqbody so that&#39;s one way to do it</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> Make the design more precise: describe the retry and dead-letter policy as configured, and explain how a stable event or idempotency key plus a database constraint or processed-event record would prevent duplicate effects. The follow-up also asked about conflicting updates; state how you would establish ownership or use versions/timestamps, rather than leaving that unresolved.</p>
+      
+    
+    </section>
+  
+
+    <section class="card">
+      <span class="badge">technical · q3</span>
+      <p><strong>Main question:</strong> The job also expects day-to-day AI-assisted development with IDE-integrated tooling, but your resume doesn’t describe that experience. Have you used any AI coding tools in your actual work or personal projects, and how do you check their suggestions before relying on them?</p>
+<div class="answer"><strong>Candidate:</strong> i used codex, claude, kiro agents. I generally prefer to use kiro.</div>
+<p><strong>Follow-up:</strong> Can you give one specific example of a task where you used Kiro or another of those tools, what it generated, and how you validated or changed the result?</p>
+<div class="answer"><strong>Candidate:</strong> i gnerally do manual testings and give commands to kiro to do things and then review code.</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>2/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>2/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>3/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>2/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>i gnerally do manual testings and give commands to kiro to do things and then review code.</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> You named tools and a general validation approach, but did not provide the requested example. Prepare one actual task and explain what the tool produced, what you changed, and which manual test or review check gave you confidence in the result.</p>
+      
+      <p class="meta">
+        Probe P1: AI-assisted development tools or AI-related development practices are not documented (Needs work first).
+        If you have used these tools, prepare a specific example and distinguish assistance from work you verified and completed yourself. If not, try a small, non-sensitive coding task with an AI tool, independently test its output, and document what it got wrong and how you checked it. Do not present the practice task as past work.
+      </p>
+    
+    
+    </section>
+  
+
+    <section class="card">
+      <span class="badge">behavioural · q4</span>
+      <p><strong>Main question:</strong> Tell me about a time at Citco when you had to coordinate with another developer or team to deliver a feature or resolve an issue. What was your role, how did you handle the collaboration, and what was the outcome?</p>
+<div class="answer"><strong>Candidate:</strong> i was wokring with some integration with salesforce with other team, having some middleware service that listens on sqs long pooling architecutre so had meeting with salesforce management team, learned about salesforce from thier team, intereacion on email...</div>
+<p><strong>Follow-up:</strong> What did you personally implement in that Salesforce/SQS integration, and what was the outcome or issue the coordination helped resolve?</p>
+<div class="answer"><strong>Candidate:</strong> i implemnted case creation, so case and contact creation for investor we create contact and then case for that conteact. there was issue of ip  restrcivtion on vpc that we resolved by passing vpc id and cidr blocks to salesforce team</div>
+      
+      
+    <table>
+      <caption>One grade for this question and its follow-ups</caption>
+      <tbody>
+      <tr>
+        <th scope="row">specificity</th>
+        <td>4/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">structure</th>
+        <td>3/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">technical accuracy</th>
+        <td>3/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">relevance</th>
+        <td>5/5</td>
+      </tr>
+    
+
+      <tr>
+        <th scope="row">evidence</th>
+        <td>4/5</td>
+      </tr>
+    </tbody>
+    </table>
+  
+      <blockquote>i implemnted case creation, so case and contact creation for investor we create contact and then case for that conteact. there was issue of ip  restrcivtion on vpc that we resolved by passing vpc id and cidr blocks to salesforce team</blockquote>
+      <p class="badge">Evidence: verified</p>
+      <p><strong>Next step:</strong> This gives a concrete feature and coordination issue. Organize it as situation, your implementation, how you coordinated with the Salesforce team, and outcome; clarify what the VPC ID and CIDR information enabled and whether the integration then worked as expected.</p>
+      
+      <p class="meta">
+        Probe P6: Cross-functional collaboration and code-review experience are not specifically described (Talking point).
+        Identify a real example from Citco or a project involving coordination, feedback, or a handoff. Explain your own role and how the interaction affected the work. If you have not participated in code reviews or cross-functional work, state that rather than implying experience.
+      </p>
+    
+    
+    </section>
+  
+
+          <footer>
+            Scores support practice; they are not hiring predictions.
+            N/A values are excluded from averages. Company research may be incomplete.
+            Suggested practice is future work.
+          </footer>
+        </main>
+      </body>
+    </html>
+  

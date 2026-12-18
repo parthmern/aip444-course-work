@@ -1,0 +1,568 @@
+{
+  "target": {
+    "slug": "target-job-2ff302fbf055",
+    "source_sha256": "2ff302fbf05568d14c366495186f5a98614b4162f081c9d56d5a334099190ea7",
+    "extraction_version": "posting-v1",
+    "extracted_at": "2026-12-12T02:22:03.661Z",
+    "raw_text": "Establish \"best-in-class\" engineering for our services by ensuring that the\nservices and the components are well-defined, modularized, secure, reliable,\ndiagnosable, actively monitored and reusable.\nDesign, implement, test and deploy distributed software services across the\nfront end (Angular) and back end (.NET).\nUse Domain Driven Design to model the business domain to define boundaries\nof microservices.\nBring modern AI-assisted development practices into the team's day-to-day\nworkflow, including IDE-integrated AI tooling, to increase development speed\nand code quality.\nProvide strong influence on our front-end and back-end architecture.\nCollaborate with the UX team, working from Figma designs, to provide and\ndeliver a customer-centric user experience to our customers.\nCollaborate with other developers and departments to create a positive work\nenvironment and technical solutions that add to the growth of the company\nDegree in Computer Science, Computer Engineering, or a related field, or\nequivalent professional experience\nMinimum 4 years of professional software engineering experience\nStrong professional experience with C#, .NET, TypeScript\nStrong professional experience with Angular (component architecture, RxJS,\nstate management).\nSolid experience integrating FinOps and RevOps systems\nWe are looking for an Intermediate Full Stack Developer to join our Engineering team.\nYou'll build and connect the systems behind how we sell to, bill and support FabStation\ncustomers, integrating revenue and finance tools such as HubSpot and QuickBooks with\nour own services. You'll work across the stack in Angular and .NET, alongside our UX\nteam, other developers and teams across the company. The role combines building well-\nstructured, reliable services with bringing modern AI-assisted development into the\nteam's daily work. You'll have a strong voice in our front-end and back-end architecture\nand will own features end to end, from design through deployment.\nWHAT YOU'LL DO:\nWHAT WE’RE LOOKING FOR:\n\nSolid experience designing and implementing REST APIs\nSolid experience working with SQL databases (schema design and queries).\nHands-on experience using AI-assisted development tools day to day (e.g.\nClaude, Claude Code, or similar) and connecting AI tooling to your IDE to speed\nup coding, testing, and code review\nProactive and moving-fast approach to work\nPython, Node.js, Vercel\nAzure SQL Database, Azure Database for PostgreSQL, Supabase\nIntegrating with HubSpot, QuickBooks, and Zapier.\nDocker and Kubernetes\nAzure Cloud integration experience, especially PaaS.\nWorking knowledge of Figma (interpreting designs, working from component\nlibraries and design specs).\nComfort integrating AI/LLM APIs or AI-powered features into applications.\nExperience with MCP (Model Context Protocol) or other agentic/IDE-integration\ntooling.\nCompetitive salary: $80,000-90,000 CAD\nComprehensive benefits package – Medical, Dental, & Vision\nPaid sick/personal days annually\n$2,000 CAD tech stipend after 1-year of employment\nFully remote work environment\nCompany-wide holiday week closure over Christmas paid by the company\nNICE TO HAVES:\nWHAT WE OFFER:\nThank you to all applicants. Only shortlisted applicants will be contacted, and everyone\nwe interview will hear back from us on the outcome.",
+    "posting": {
+      "title": "Intermediate Full Stack Developer",
+      "company": "FabStation",
+      "location": null,
+      "remote_status": "remote",
+      "required_skills": [
+        "C#",
+        ".NET",
+        "TypeScript",
+        "Angular, including component architecture, RxJS, and state management",
+        "REST API design and implementation",
+        "SQL databases, including schema design and queries",
+        "FinOps and RevOps systems integration",
+        "Day-to-day use of AI-assisted development tools, including IDE-integrated tooling"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Node.js",
+        "Vercel",
+        "Azure SQL Database",
+        "Azure Database for PostgreSQL",
+        "Supabase",
+        "HubSpot, QuickBooks, and Zapier integration",
+        "Docker",
+        "Kubernetes",
+        "Azure Cloud integration, especially PaaS",
+        "Figma, including interpreting designs, component libraries, and design specifications",
+        "Integrating AI/LLM APIs or AI-powered features into applications",
+        "MCP (Model Context Protocol) or other agentic/IDE-integration tooling"
+      ],
+      "experience_level": "Intermediate; minimum 4 years of professional software engineering experience",
+      "education": [
+        "Degree in Computer Science, Computer Engineering, or a related field, or equivalent professional experience"
+      ],
+      "salary": {
+        "minimum": 80000,
+        "maximum": 90000,
+        "currency": "CAD",
+        "period": null,
+        "source_text": "Competitive salary: $80,000-90,000 CAD"
+      },
+      "responsibilities": [
+        "Design, implement, test, and deploy distributed software services across Angular front ends and .NET back ends.",
+        "Model business domains using Domain Driven Design to define microservice boundaries.",
+        "Build and connect systems used to sell to, bill, and support FabStation customers, including revenue and finance tools such as HubSpot and QuickBooks.",
+        "Establish well-defined, modular, secure, reliable, diagnosable, actively monitored, and reusable services and components.",
+        "Bring AI-assisted development practices and IDE-integrated AI tooling into the team's day-to-day workflow.",
+        "Influence front-end and back-end architecture and own features end to end, from design through deployment.",
+        "Collaborate with the UX team using Figma designs to deliver a customer-centric user experience.",
+        "Collaborate with developers and other departments to create a positive work environment and technical solutions that support company growth."
+      ],
+      "interview_process": [
+        "Only shortlisted applicants will be contacted.",
+        "Everyone interviewed will hear back about the outcome."
+      ],
+      "technical_assessments": [],
+      "competencies": [
+        "Proactive, fast-moving approach to work",
+        "Collaboration",
+        "Customer-centricity",
+        "Architectural influence",
+        "Focus on code quality and development speed"
+      ]
+    }
+  },
+  "resume": {
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Context API",
+      "Redux",
+      "Recoil",
+      "WebSocket",
+      "Socket.io",
+      "NextAuth.js",
+      "ORMs",
+      "Prisma",
+      "Spring Boot",
+      "Spring Data JPA",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Oracle",
+      "PostgreSQL",
+      "MongoDB",
+      "Git",
+      "GitHub",
+      "Postman",
+      "Jira",
+      "CI/CD pipelines",
+      "AWS EC2",
+      "AWS S3",
+      "AWS CloudFront",
+      "AWS Auto Scaling Groups",
+      "AWS ECR",
+      "AWS ECS",
+      "AWS Lambda",
+      "AWS IAM",
+      "AWS SNS",
+      "AWS CloudWatch",
+      "AWS Step Functions",
+      "Docker",
+      "Kubernetes",
+      "Cloudflare Workers",
+      "Jest",
+      "Supertest",
+      "Vitest",
+      "Cypress",
+      "Grafana",
+      "Grafana k6",
+      "Agile",
+      "Scrum",
+      "Automated testing",
+      "Linux",
+      "Bash scripting",
+      "Software Development Life Cycle (SDLC)",
+      "Object-oriented programming",
+      "Database management systems"
+    ],
+    "experience": [
+      {
+        "organization": "Citco Group Limited",
+        "role": "Software Developer Intern (Full stack: Java Spring Boot and MERN stack)",
+        "dates": "May 2025 – Present",
+        "responsibilities": [
+          "Developed responsive web applications using React.js, Redux Toolkit, and Bootstrap.",
+          "Implemented client-side routing and server-state management using TanStack Router and TanStack Query, and built user interfaces with Material UI.",
+          "Developed REST APIs and backend services using Hono and TypeScript, and designed PostgreSQL schemas and table relationships.",
+          "Worked in a Turborepo monorepo managing multiple microservices and frontend applications.",
+          "Integrated SOAP-based APIs with backend services, including Salesforce integration for enterprise data synchronization.",
+          "Built asynchronous Signatory and Scheduler services using Java, Kotlin, and Spring Boot for background job processing and inter-service communication.",
+          "Used Bash on Linux to automate creation of PostgreSQL Docker containers for integration testing.",
+          "Developed test scenarios and scripts, and performed frontend and backend testing, including data validation with Zod.",
+          "Worked with AWS Step Functions and Lambda to implement and orchestrate serverless workflows.",
+          "Configured and monitored AWS CloudWatch dashboards and alarms for application health, performance, and service failures.",
+          "Developed testing environments and pipelines for unit, integration, end-to-end, automated regression, and non-functional testing, including load, stress, spike, and soak testing using Grafana and k6."
+        ],
+        "achievements": [
+          "Reported a 40% decrease in regression testing time through testing and data-validation work."
+        ],
+        "technologies": [
+          "React.js",
+          "Redux Toolkit",
+          "Bootstrap",
+          "TanStack Router",
+          "TanStack Query",
+          "Material UI",
+          "Hono",
+          "TypeScript",
+          "PostgreSQL",
+          "Turborepo",
+          "SOAP",
+          "Salesforce",
+          "Java",
+          "Kotlin",
+          "Spring Boot",
+          "Bash",
+          "Linux",
+          "Docker",
+          "Zod",
+          "AWS Step Functions",
+          "AWS Lambda",
+          "AWS CloudWatch",
+          "Grafana",
+          "k6"
+        ]
+      }
+    ],
+    "education": [
+      "Seneca Polytechnic, Toronto, ON — Computer Programming and Analysis; GPA: 4.00/4.00; Dean’s Honor; expected graduation April 2027."
+    ],
+    "certifications_training": [],
+    "projects": [
+      {
+        "name": "Code Ladder Arena - Remote Code Execution Judge",
+        "description": "A remote code-execution judging platform with frontend, problem, evaluator, and WebSocket services.",
+        "technologies": [
+          "React.js",
+          "Express.js",
+          "Fastify",
+          "TypeScript",
+          "Socket.io",
+          "Redis",
+          "Docker",
+          "Recoil",
+          "Tailwind CSS",
+          "Firebase",
+          "MongoDB",
+          "Postman",
+          "GitHub Actions",
+          "AWS S3",
+          "AWS CloudFront",
+          "AWS EC2",
+          "NGINX",
+          "SSL",
+          "C++",
+          "Java",
+          "Python"
+        ],
+        "responsibilities": [
+          "Developed the frontend using React.js, Recoil, and Tailwind CSS, and deployed it on AWS S3 and CloudFront through CI/CD pipelines.",
+          "Built a problem service using Node.js and Express.js with MongoDB storage, and tested REST APIs using Postman.",
+          "Set up API monitoring and email notifications for service downtime or failures.",
+          "Created a TypeScript evaluator service that executes C++, Java, and Python code in Docker containers.",
+          "Implemented a WebSocket service using Socket.io for real-time updates.",
+          "Configured GitHub Actions CI/CD pipelines and deployed Dockerized microservices on AWS EC2 with NGINX as a reverse proxy and SSL."
+        ],
+        "achievements": [
+          "Reported that monitoring helped identify issues 30% faster.",
+          "Reported a 50% improvement in system security from executing code within Docker containers."
+        ]
+      },
+      {
+        "name": "CodeReplHatch – Cloud Sandbox (Replit-like MVP)",
+        "description": "A containerized sandbox platform that provisions isolated Node.js environments with real-time execution.",
+        "technologies": [
+          "TypeScript",
+          "React",
+          "Hono",
+          "Express.js",
+          "Docker",
+          "Kubernetes",
+          "Helm",
+          "AWS S3",
+          "Socket.io",
+          "node-pty",
+          "NGINX"
+        ],
+        "responsibilities": [
+          "Built a platform that provisions isolated Node.js environments using Kubernetes pods.",
+          "Developed an initialization service with Hono and TypeScript to clone default templates from AWS S3 into user workspaces.",
+          "Implemented a runner service with Express, TypeScript, node-pty, and WebSockets for interactive pseudo-terminals.",
+          "Designed an orchestrator using Kubernetes and Helm to create a dedicated pod per session, with initialization and sidecar containers for S3 synchronization.",
+          "Integrated NGINX Ingress to expose runner and user Node.js servers, and isolated AWS S3 access in a sidecar container."
+        ],
+        "achievements": []
+      },
+      {
+        "name": "Microservices-Based Ride Booking System (MVP)",
+        "description": "A ride-booking backend using service discovery, real-time driver location tracking, and event-driven notifications.",
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "JPA",
+          "MySQL",
+          "Flyway",
+          "Redis",
+          "Kafka",
+          "Eureka",
+          "WebSockets",
+          "SockJS",
+          "STOMP",
+          "Postman"
+        ],
+        "responsibilities": [
+          "Built a microservices-based ride-booking backend using Spring Boot and Eureka for service discovery.",
+          "Designed a location service using Redis Geospatial to track drivers and find nearby drivers within a 5 km radius.",
+          "Implemented Kafka-based event communication and WebSocket notifications using SockJS and STOMP for ride requests and driver responses.",
+          "Managed database persistence and schema migrations using MySQL and Flyway.",
+          "Validated REST APIs using Postman."
+        ],
+        "achievements": []
+      },
+      {
+        "name": "Study Notion - API-based EdTech Platform",
+        "description": "An EdTech platform with account security features, course purchasing, and responsive interfaces.",
+        "technologies": [
+          "React.js",
+          "Redux",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "JWT",
+          "NodeMailer",
+          "Razorpay",
+          "Tailwind CSS",
+          "Postman"
+        ],
+        "responsibilities": [
+          "Implemented authentication and authorization using JWT, secure cookies, hashed passwords, and role-based access control.",
+          "Added OTP verification using NodeMailer.",
+          "Integrated Razorpay for course purchases.",
+          "Implemented Redux state management and responsive Tailwind layouts for eight device types.",
+          "Converted key data points and tested REST APIs using Postman."
+        ],
+        "achievements": [
+          "Reported a 60% increase in overall account security from authentication and OTP features.",
+          "Reported a 70% improvement in user experience and a decrease in page load time following Redux implementation and optimization."
+        ]
+      }
+    ],
+    "accomplishments": [
+      "Graduated coursework GPA listed as 4.00/4.00 at Seneca Polytechnic.",
+      "Received Dean’s Honor at Seneca Polytechnic."
+    ]
+  },
+  "probe_map": {
+    "strengths": [
+      {
+        "id": "S1",
+        "qualification": "Java and Spring Boot development",
+        "resume_evidence": "At Citco, built asynchronous Signatory and Scheduler services using Java, Kotlin, and Spring Boot. The ride-booking project also used Spring Boot, JPA, and Eureka.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-6-a07a0c53f94b"
+        ],
+        "story_prompt": "Use the Citco services or ride-booking backend: prepare to explain the design decisions, your specific contribution, a challenge you encountered, and the outcome."
+      },
+      {
+        "id": "S2",
+        "qualification": "REST API and backend service development",
+        "resume_evidence": "At Citco, developed backend services with Hono and TypeScript and designed PostgreSQL schemas. In Code Ladder Arena and Study Notion, built backend services and tested REST APIs.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-4-27c14705b46f",
+          "posting-5-d013155f5a4a",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use a specific API or service you built: describe its users or consumers, design choices, validation or testing, your contribution, and a problem you solved."
+      },
+      {
+        "id": "S3",
+        "qualification": "Full-stack JavaScript and TypeScript development",
+        "resume_evidence": "At Citco, developed React interfaces and TypeScript backend services. Projects include React frontends and Node.js/Express or Hono services, including Code Ladder Arena and Study Notion.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-5-d013155f5a4a",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Choose a feature spanning frontend and backend. Prepare to explain how you divided the work, handled state or data flow, what was difficult, and what you delivered."
+      },
+      {
+        "id": "S4",
+        "qualification": "Microservices and distributed service patterns",
+        "resume_evidence": "Worked in a Turborepo monorepo managing multiple microservices and frontend applications at Citco. Built microservices for the ride-booking project and separate services for Code Ladder Arena.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-3-9beb508d8605"
+        ],
+        "story_prompt": "Use the ride-booking project or a documented Citco service: explain service boundaries and communication, a tradeoff you considered, your role, and how you handled a failure or integration challenge."
+      },
+      {
+        "id": "S5",
+        "qualification": "Cloud development and deployment",
+        "resume_evidence": "At Citco, worked with AWS Lambda and Step Functions for serverless workflows and CloudWatch dashboards and alarms. Projects document deployments using AWS S3, CloudFront, and EC2, as well as Kubernetes-based sandbox environments.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-3-9beb508d8605",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Choose one documented AWS or Kubernetes example. Prepare to describe the architecture, your hands-on contribution, an operational or configuration challenge, and how you verified it worked."
+      },
+      {
+        "id": "S6",
+        "qualification": "Relational and NoSQL database experience",
+        "resume_evidence": "Designed PostgreSQL schemas and table relationships at Citco. Project experience includes MongoDB for Code Ladder Arena and Study Notion, and MySQL with Flyway for the ride-booking system.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-4-27c14705b46f",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Compare a relational and a NoSQL example you worked on. Explain the data-modeling decision, how the application used the data, your contribution, and any tradeoffs or issues."
+      },
+      {
+        "id": "S7",
+        "qualification": "Testing, quality, and reliability practices",
+        "resume_evidence": "At Citco, developed testing environments and pipelines for unit, integration, end-to-end, regression, and non-functional testing, including load, stress, spike, and soak tests using Grafana and k6. The resume reports a 40% decrease in regression testing time.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use the regression-testing work: explain the prior difficulty, what you personally changed, how you measured the reported time reduction, and what limits or caveats apply to that result."
+      },
+      {
+        "id": "S8",
+        "qualification": "CI/CD and version-control experience",
+        "resume_evidence": "Configured GitHub Actions CI/CD pipelines for Code Ladder Arena and deployed Dockerized services. The resume also lists Git and CI/CD pipelines among skills.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-3-9beb508d8605",
+          "posting-6-a07a0c53f94b",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use the Code Ladder Arena pipeline: prepare to explain what it automated, how you diagnosed a pipeline or deployment issue if applicable, your contribution, and the resulting workflow."
+      },
+      {
+        "id": "S9",
+        "qualification": "Security-conscious implementation in projects",
+        "resume_evidence": "Code Ladder Arena runs submitted code in Docker containers. Study Notion documents JWT authentication, secure cookies, hashed passwords, role-based access control, and OTP verification.",
+        "market_posting_ids": [
+          "posting-1-805a7c356b3f",
+          "posting-2-630ae6452645",
+          "posting-4-27c14705b46f",
+          "posting-6-a07a0c53f94b",
+          "posting-7-f4d7ea45de27",
+          "posting-8-57f3d035d3d6"
+        ],
+        "story_prompt": "Use one authentication example and the code-execution project: explain the risk each design addressed, the controls you implemented, your contribution, and what limitations remained."
+      }
+    ],
+    "probes": [
+      {
+        "id": "P1",
+        "topic": "AI-assisted development tools or AI-related development practices are not documented",
+        "question": "Which AI-assisted development tools or AI-related features have you used, and how do you validate their output or manage risks?",
+        "resume_evidence": null,
+        "market_evidence": "AI-assisted development tools or AI-related practices are named in posting-1-805a7c356b3f, posting-4-27c14705b46f, posting-5-d013155f5a4a, posting-6-a07a0c53f94b, and posting-8-57f3d035d3d6.",
+        "preparation": "If you have used these tools, prepare a specific example and distinguish assistance from work you verified and completed yourself. If not, try a small, non-sensitive coding task with an AI tool, independently test its output, and document what it got wrong and how you checked it. Do not present the practice task as past work.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P2",
+        "topic": "Shopify development and integrations are not documented",
+        "question": "Have you built or maintained a Shopify app or integrated with Shopify APIs?",
+        "resume_evidence": null,
+        "market_evidence": "Shopify apps, APIs, and integrations are specified in posting-4-27c14705b46f.",
+        "preparation": "For roles targeting Shopify, complete a small practice integration using Shopify's development resources and prepare to explain authentication, API usage, and testing. If you have no prior experience, say so clearly and describe only related API work as transferable experience.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P3",
+        "topic": "Application security at scale is not established by the documented project security work",
+        "question": "What security work have you done across a production application or at scale, and how did you assess or monitor its effectiveness?",
+        "resume_evidence": "Project experience includes Docker-based execution of submitted code and authentication controls in Study Notion. The resume does not document operating application security at scale.",
+        "market_evidence": "Secure development is requested across posting-1-805a7c356b3f, posting-2-630ae6452645, posting-4-27c14705b46f, posting-6-a07a0c53f94b, posting-7-f4d7ea45de27, and posting-8-57f3d035d3d6; posting-7-f4d7ea45de27 specifically calls for application security at scale.",
+        "preparation": "Prepare an accurate explanation of the controls in the code-execution or authentication projects, including your personal role and limitations. For roles requiring security at scale, first study a focused threat-modeling and security-testing workflow and apply it to a project; do not equate project controls with scaled security operations.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P4",
+        "topic": "Production application ownership and production support are not clear from the resume",
+        "question": "Which applications have you supported in production, and can you describe an incident, root-cause investigation, or release you owned?",
+        "resume_evidence": "The resume documents deployment of Code Ladder Arena services to AWS EC2 and frontend assets to S3 and CloudFront, and monitoring setup. It does not specify production usage, production support, or incident ownership.",
+        "market_evidence": "Production software or web-product experience is emphasized in posting-1-805a7c356b3f, posting-5-d013155f5a4a, posting-6-a07a0c53f94b, and posting-7-f4d7ea45de27. Production troubleshooting and reliability are also recurring responsibilities in posting-1-805a7c356b3f, posting-2-630ae6452645, posting-3-9beb508d8605, posting-5-d013155f5a4a, posting-6-a07a0c53f94b, and posting-8-57f3d035d3d6.",
+        "preparation": "Clarify whether the deployed project served real users or was a project deployment, and prepare a truthful example of monitoring, troubleshooting, or deployment work. If you have no production-support example, state that directly and use the closest documented monitoring or testing example without calling it production incident experience.",
+        "triage": "Talking point",
+        "suggested_future_work": false
+      },
+      {
+        "id": "P5",
+        "topic": "Test-driven development is not documented",
+        "question": "Have you used a test-first workflow, writing a failing test before implementing a change?",
+        "resume_evidence": "The resume documents extensive automated testing, but does not specify test-driven development.",
+        "market_evidence": "Test-driven development is specifically mentioned in one posting; testing or quality assurance is requested in posting-1-805a7c356b3f, posting-2-630ae6452645, posting-6-a07a0c53f94b, and posting-8-57f3d035d3d6.",
+        "preparation": "Review an existing test and implementation you worked on to determine whether you used a test-first sequence. If you have not, practice the red-green-refactor loop on a small feature and be clear that it is new practice rather than prior experience.",
+        "triage": "Needs work first",
+        "suggested_future_work": true
+      },
+      {
+        "id": "P6",
+        "topic": "Cross-functional collaboration and code-review experience are not specifically described",
+        "question": "How have you worked with teammates or partners to review, clarify, and deliver a feature?",
+        "resume_evidence": "The resume documents work on frontend, backend, testing, and integration tasks, but does not specify code reviews or collaboration with product, design, QA, or other partners.",
+        "market_evidence": "Collaboration with engineers and cross-functional partners is requested across the postings. Code reviews are specifically mentioned in several postings, as reflected in the market summary.",
+        "preparation": "Identify a real example from Citco or a project involving coordination, feedback, or a handoff. Explain your own role and how the interaction affected the work. If you have not participated in code reviews or cross-functional work, state that rather than implying experience.",
+        "triage": "Talking point",
+        "suggested_future_work": false
+      }
+    ],
+    "unique_value": [
+      {
+        "value": "Combines frontend and backend development with hands-on cloud and containerized platform projects, including a remote code-execution judge and a Kubernetes-based interactive sandbox.",
+        "resume_evidence": "Code Ladder Arena includes a Docker-based evaluator, WebSocket service, and AWS deployments. CodeReplHatch provisions isolated Node.js environments with Kubernetes pods and interactive pseudo-terminals."
+      },
+      {
+        "value": "Has documented breadth in software testing, from automated regression through load, stress, spike, and soak testing, alongside service monitoring.",
+        "resume_evidence": "At Citco, developed testing environments and pipelines for unit, integration, end-to-end, regression, and non-functional testing using Grafana and k6, and configured CloudWatch dashboards and alarms."
+      },
+      {
+        "value": "Has experience across both Java/Spring services and JavaScript/TypeScript full-stack applications.",
+        "resume_evidence": "At Citco, worked with Java, Kotlin, and Spring Boot services as well as React, TypeScript, Hono, and PostgreSQL; projects also include Node.js services and Spring Boot microservices."
+      }
+    ],
+    "honesty_note": "Do not invent or exaggerate experience, responsibilities, achievements, or metrics. Treat reported resume metrics as claims to explain with their measurement and limitations. Distinguish project deployments and testing from production operation unless production use is confirmed. Suggested learning, practice, or implementation work in the probes has not yet been completed and must not be presented as past achievement."
+  },
+  "research": {
+    "findings": [
+      {
+        "topic": "Business and product",
+        "finding": "FabStation describes FabStation-STEEL as a mixed-reality/BIM solution for steel fabricators. Its product information says it brings detailers’ 3D models into factory workflows and supports export of IFC files from Tekla Structures, SDS2, or Advanced Steel; its FAQ describes a subscription model priced per device.",
+        "source_url": "https://www.fabstation.com/products",
+        "source_type": "company statement",
+        "uncertainty": "Company product-page description; details may change over time."
+      },
+      {
+        "topic": "Customer and user context",
+        "finding": "The company frames the product as intended for fabrication-floor use, including shop-floor visualization and quality-control workflows, rather than solely desk-based use.",
+        "source_url": "https://www.fabstation.com/polesa",
+        "source_type": "company statement",
+        "uncertainty": "This is company marketing copy on a use-case page, not an independent evaluation."
+      },
+      {
+        "topic": "Recent development",
+        "finding": "A 2025 update page announced roadmap webinars for June 18–19, 2025, describing them as sessions about new features and the 2025 roadmap with Q&A.",
+        "source_url": "https://www.fabstation.com/may-update",
+        "source_type": "company statement",
+        "uncertainty": "The announcement is historical and does not establish what was ultimately released."
+      },
+      {
+        "topic": "Company recognition and growth",
+        "finding": "The Government of British Columbia's trade office reported that Eterio Realities, whose flagship product is FabStation, won a 2024 BC Export Award and was expanding its global reach.",
+        "source_url": "https://www.britishcolumbia.ca/news-stories/on-the-cutting-edge-of-steel-fabrication",
+        "source_type": "third-party report",
+        "uncertainty": "The report concerns parent/company Eterio Realities and gives limited detail about the award or expansion."
+      },
+      {
+        "topic": "Role context",
+        "finding": "A third-party remote-jobs listing describes a FabStation Intermediate Full Stack Developer role as building Angular and .NET RevOps systems and integrating HubSpot, QuickBooks, and internal services. This closely matches the supplied posting, but is not evidence of the actual hiring process.",
+        "source_url": "https://www.remoterocketship.com/ca/company/fabstation",
+        "source_type": "third-party report",
+        "uncertainty": "Job listing is third-party and may be stale or paraphrased; treat role wording as corroborative only."
+      }
+    ],
+    "limitations": [
+      "Search results did not provide a reliable, company-specific account of engineering culture or the actual interview stages. The supplied posting states only that shortlisted applicants are contacted and interviewed candidates will receive an outcome.",
+      "The company/product and customer information is largely company-authored marketing. Independent evidence about product performance was limited.",
+      "No verified company-specific interview accounts were found; do not infer coding rounds or process stages."
+    ],
+    "status": "partial",
+    "researched_at": "2026-12-12T02:22:16.170Z",
+    "target_sha256": "2ff302fbf05568d14c366495186f5a98614b4162f081c9d56d5a334099190ea7",
+    "searches": 4,
+    "model_turns": 5,
+    "source_urls": [
+      "https://akta.pro/company-profiles/02m15y4/fabstation",
+      "https://builtin.com/company/fabstation",
+      "https://cn.britishcolumbia.ca/news-stories/on-the-cutting-edge-of-steel-fabrication",
+      "https://industrialmachinerydigest.com/directory/company/fabstation",
+      "https://www.britishcolumbia.ca/news-stories/on-the-cutting-edge-of-steel-fabrication",
+      "https://www.fabstation.com/about",
+      "https://www.fabstation.com/automating-structural-steel-layout",
+      "https://www.fabstation.com/hanwha",
+      "https://www.fabstation.com/may-update",
+      "https://www.fabstation.com/polesa",
+      "https://www.fabstation.com/products",
+      "https://www.fabstation.com/technology_shop_floor",
+      "https://www.remoterocketship.com/ca/company/fabstation",
+      "https://www.remoterocketship.com/company/fabstation",
+      "https://www.youtube.com/watch?v=0tJ7ZYFo3Ks"
+    ]
+  }
+}

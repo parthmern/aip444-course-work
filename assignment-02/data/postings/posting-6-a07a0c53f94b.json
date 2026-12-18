@@ -1,0 +1,67 @@
+{
+  "slug": "posting-6-a07a0c53f94b",
+  "source_sha256": "a07a0c53f94b0e5ac990ab130067351141f3d3aa1a28ff4567415e1dbdfa7d66",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:20:04.892Z",
+  "raw_text": "Software Engineer\nDevelop and maintain backend services using Java and Spring Boot.\nBuild and enhance RESTful APIs that support secure healthcare data exchange\nand system integrations.\nContribute to cloud-native applications and services running on AWS.\nHelp modernise healthcare integration capabilities using HL7 messaging, APIs\nand event-driven processing.\nSupport healthcare integrations, including business-specific processing, data\ntransformation, and workflows that enable clinical data exchange between\nResMed solutions and external healthcare systems.\nWrite and maintain unit, integration and automated tests that support reliable\nsoftware delivery.\nBuild, maintain and use CI/CD pipelines and apply secure development\npractices throughout your work.\nhttps://dashboard.tsenta.com/dashboard/applications/4b502c20-6852-4ce0-a2dd-\n6db8009c3994\nLocation: Halifax, Canada\nBuild the connections that help healthcare data move securely.\nHealthcare systems depend on reliable connections to exchange the information that\nsupports care. As a Software Engineer on Resmed’s Hydra team in Canada, you’ll help\nbuild and evolve the cloud-native services that make those connections possible.\nYour work will focus on backend development and healthcare interoperability, including\nHL7 messaging, RESTful APIs and event-driven services. You'll contribute to the\ndevelopment, enhancement, and maintenance of backend services and cloud-native\nintegration capabilities that support ResMed's healthcare interoperability solutions and\nconnectivity with external healthcare systems\nYou’ll join a small engineering team where you can take ownership of your work, solve\nreal production problems and help create secure, reusable integration capabilities that\ncan grow with Resmed.\nWhat You'll Do\n\nTroubleshoot application and integration issues, investigate root causes, and\nimprove reliability and performance.\nParticipate in code reviews and technical discussions, applying feedback to\nstrengthen your solutions.\nCollaborate with engineers, technical leads, product managers and cross-\nfunctional partners to deliver new integration capabilities.\nContribute to technical documentation and share knowledge across the team.\nUse AI-assisted development tools to support development efficiency, testing,\ndocumentation and code quality.\nParticipate in an on-call rotation supporting production services, investigating\nincidents and helping restore service when issues occur. The team currently\nexpects this rotation to be approximately once per month.\n2–4 years of professional software engineering experience.\nHands-on experience developing backend applications and services with Java\nand Spring Boot.\nExperience developing RESTful APIs, with an understanding of HTTP,\nauthentication and error handling. This role requires experience building APIs,\nrather than only consuming existing APIs.\nExperience developing or supporting applications in AWS or another cloud\nenvironment.\nExperience working with databases as part of application development,\nincluding data access and queries.\nExperience with Git, automated testing and CI/CD practices.\nAn understanding of secure software development principles, including secure\ncoding, authentication, authorisation and data protection.\nStrong troubleshooting and problem-solving skills, with the ability to investigate\nissues and debug code.\nA bachelor’s degree in Computer Science, Software Engineering, or equivalent\nprofessional experience.\nWillingness to participate in the team’s production on-call rotation.\nWhat You Bring\n\nExperience with HL7, healthcare interoperability or healthcare integration\nplatforms.\nExperience with event-driven architectures, asynchronous processing,\nmessaging systems, NoSQL databases or AWS serverless technologies.\nFamiliarity with Docker, Kubernetes, AWS EKS, Terraform, application security\ntooling or AI-assisted development tools.\nOwnership: You take responsibility for your work, follow problems through to\nresolution and know when to ask for input.\nPractical Problem-Solving: You dig into issues methodically, look for the\nunderlying cause and focus on solutions that hold up in production.\nCollaboration: You work openly with others, contribute thoughtfully to technical\ndiscussions and value different perspectives.\nCuriosity: You want to understand how and why systems work, and you’re\ncomfortable learning as the platform and healthcare integration landscape\nevolve.\nReliability: You understand the responsibility that comes with supporting\nproduction systems and approach issues with care and accountability.\nNice to Have\nWhat Sets You Apart\nWhy Join Resmed\nThe Hydra team is building integration capabilities that help Resmed solutions exchange\nhealthcare data securely and reliably with external systems. You'll contribute to the\ndevelopment and modernization of ResMed's healthcare integration capabilities, helping\nestablish scalable, reusable solutions that simplify connectivity across healthcare\nsystems and partners.\nYou'll work on meaningful engineering challenges, building secure, reliable backend\nservices and integration solutions that enable the exchange of healthcare data across\nsystems. You’ll also help shape reusable capabilities intended to make it simpler and\nmore consistent to connect new healthcare partners and systems.\n\nEmployer-paid Extended health care with vision, dental care, and short-term\ndisability coverage\nEmployee-paid employee and dependent life/AD&D and long-term disability\ncoverage\nSleep health solutions, wellness programs and Employee Assistance Program\n(EAP)\nRRSP with company contribution, Employee Stock Purchase Plan (ESPP), and\ntuition assistance\nThe team values hands-on contribution, shared problem-solving and ownership. While\nthere is no set requirement to work on-site on specific days, you should be available for\nin-person collaboration when needed during your first few months.\nBenefits and Compensation\nAt Resmed, we're shaping the future by investing in our people through competitive pay,\nflexible work arrangements, and programs that support personal health and professional\ngrowth.\nBenefits available to eligible employees may include:\nCompensation: Compensation is based on factors including geographic location,\nqualifications, experience, skills, and internal equity.\n#LI-NAM\nJoining us is more than saying “yes” to making the world a healthier place. It’s\ndiscovering a career that’s challenging, supportive and inspiring. Where a culture driven\nby excellence helps you not only meet your goals, but also create new ones. We focus\non creating a diverse and inclusive culture, encouraging individual expression in the\nworkplace and thrive on the innovative ideas this generates. If this sounds like the\nworkplace for you, apply now! We commit to respond to every applicant.",
+  "posting": {
+    "title": "Software Engineer",
+    "company": "ResMed",
+    "location": "Halifax, Canada",
+    "remote_status": "unspecified",
+    "required_skills": [
+      "Backend development with Java and Spring Boot",
+      "Building RESTful APIs, including understanding HTTP, authentication, and error handling",
+      "Experience developing APIs, not only consuming them",
+      "Experience developing or supporting applications in AWS or another cloud environment",
+      "Database experience, including data access and queries",
+      "Git",
+      "Automated testing",
+      "CI/CD practices",
+      "Secure software development, including secure coding, authentication, authorisation, and data protection",
+      "Troubleshooting, problem-solving, and debugging",
+      "Willingness to participate in the production on-call rotation"
+    ],
+    "preferred_skills": [
+      "HL7, healthcare interoperability, or healthcare integration platforms",
+      "Event-driven architectures, asynchronous processing, or messaging systems",
+      "NoSQL databases",
+      "AWS serverless technologies",
+      "Docker",
+      "Kubernetes",
+      "AWS EKS",
+      "Terraform",
+      "Application security tooling",
+      "AI-assisted development tools"
+    ],
+    "experience_level": "2–4 years of professional software engineering experience",
+    "education": [
+      "Bachelor’s degree in Computer Science, Software Engineering, or equivalent professional experience"
+    ],
+    "salary": null,
+    "responsibilities": [
+      "Develop and maintain backend services using Java and Spring Boot",
+      "Build and enhance RESTful APIs for secure healthcare data exchange and system integrations",
+      "Contribute to cloud-native applications and services running on AWS",
+      "Modernise healthcare integration capabilities using HL7 messaging, APIs, and event-driven processing",
+      "Support healthcare integrations, including business-specific processing, data transformation, and workflows for clinical data exchange",
+      "Write and maintain unit, integration, and automated tests",
+      "Build, maintain, and use CI/CD pipelines and apply secure development practices",
+      "Troubleshoot application and integration issues, investigate root causes, and improve reliability and performance",
+      "Participate in code reviews and technical discussions",
+      "Collaborate with engineers, technical leads, product managers, and cross-functional partners",
+      "Contribute to technical documentation and share knowledge",
+      "Use AI-assisted development tools to support development efficiency, testing, documentation, and code quality",
+      "Participate in an on-call rotation, investigate production incidents, and help restore service"
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Ownership",
+      "Practical problem-solving",
+      "Collaboration",
+      "Curiosity",
+      "Reliability"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "status": "partial",
+  "researched_at": "2026-12-12T03:02:37.175Z",
+  "target_sha256": "82b8f4d0e1f8fa8806fde297768db9d7e9dc83d9967c18256525a8ced93c9e0a",
+  "findings": [
+    {
+      "topic": "Product/business context",
+      "finding": "A S&P Global Market Intelligence-hosted page on Cappitech says its SFTR solution supports uploading trade data and automatically enriching it with UTI and product details. This is a concrete example of a workflow/data product in the division’s portfolio, though it does not establish that the Toronto role works on this product.",
+      "source_url": "https://www.spglobal.com/marketintelligence/en/mi/products/cappitech-sftr-solution.html",
+      "source_type": "company statement",
+      "uncertainty": "Product-specific company page; no evidence ties this role or team to Cappitech."
+    },
+    {
+      "topic": "Reported interview process",
+      "finding": "A third-party interview-preparation page describes an S&P Global software engineer candidate account with stages including HR screening, a conversational senior-director interview, and technical rounds; it mentions practical programming, SQL, project deep-dives, and object-oriented design in its broader discussion.",
+      "source_url": "https://prachub.com/interview-guide/s-and-p-global-software-engineer-interview-questions-guide-2026",
+      "source_type": "third-party report",
+      "uncertainty": "Anecdotal and general to S&P Global software engineering; not confirmed as specific to S&P Global Market Intelligence, Toronto, this Engineer I role, or the current hiring process."
+    }
+  ],
+  "limitations": [
+    "Official careers and broad Market Intelligence pages returned access-denied results, so no dependable company-culture or current-development findings could be supported from the available search excerpts.",
+    "Search results did not verify which product/team this position supports or provide a confirmed interview process for the exact role.",
+    "The job posting itself lists relevant technologies and responsibilities, but company research alone cannot confirm they are used by any particular team."
+  ],
+  "searches": 5,
+  "model_turns": 6,
+  "source_urls": [
+    "https://7wdata.be/company/s-p-global-market-intelligence",
+    "https://akta.pro/company-profiles/0003o63/s-p-global-market-intelligence",
+    "https://baike.baidu.com/en/item/S%26P%20Global%20Market%20Intelligence/5232743",
+    "https://dataford.io/interview-guides/sandp-global/software-engineer",
+    "https://finance.yahoo.com/news/hardest-companies-interview-according-glassdoor-000957968.html",
+    "https://prachub.com/interview-guide/s-and-p-global-software-engineer-interview-questions-guide-2026",
+    "https://tracxn.com/d/insights/merger-acquisition-deals-brief/sp-global-acquires-with-intelligence/__iKFewH0CZOjmtPQ8WbsacxDe4IWOEiOjD-AXZDQz32o",
+    "https://wellfound.com/jobs/4969640-software-engineer-full-stack-react-typescript-java",
+    "https://www.spglobal.com/careers",
+    "https://www.spglobal.com/marketintelligence/en",
+    "https://www.spglobal.com/marketintelligence/en/mi/products/cappitech-sftr-solution.html",
+    "https://www.spglobal.com/marketintelligence/en/mi/products/data-explorers.html",
+    "https://www.spglobal.com/marketintelligence/en/news-insights/research/2022-global-private-equity-outlook",
+    "https://www.spglobal.com/marketintelligence/en/news-insights/research/canada-mining-by-the-numbers-2023",
+    "https://www.spglobal.com/marketintelligence/en/news-insights/research/mining-ma-in-2022-copper-targets-favored-over-gold",
+    "https://www.spglobal.com/marketintelligence/en/news-insights/research/us-insurance-technology-market-report-reversing-stock-declines",
+    "https://www.spglobal.com/marketintelligence/en/products/xpressfeed"
+  ]
+}

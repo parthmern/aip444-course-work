@@ -1,0 +1,54 @@
+{
+  "slug": "posting-3-9beb508d8605",
+  "source_sha256": "9beb508d8605e8919a1f623996d57edbeb28da7d5101dee73ba702645e9e0055",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:19:49.956Z",
+  "raw_text": "Bonus based on performance\nHealth insurance\nTraining & development\nDesign, develop, and maintain full stack applications using Java and modern\nfront-end frameworks\nBuild and optimize RESTful APIs and microservices for scalable backend\nsystems\nCollaborate with cross-functional teams including product managers, designers,\nand QA engineers\nWrite clean, maintainable, and well-documented code following best practices\nParticipate in code reviews, technical discussions, and Agile/Scrum ceremonies\nTroubleshoot, debug, and resolve application issues across the full stack\nContribute to the continuous improvement of development processes and\nCI/CD pipelines\nProven experience as a Full Stack Developer with strong proficiency in Java\n(Spring Boot, Spring MVC)\nHands-on experience with front-end technologies such as React, Angular, or\nVue.js\nSolid understanding of RESTful API design and microservices architecture\nhttps://dashboard.tsenta.com/dashboard/applications/9e754fc2-9412-4e12-8edf-\nb6236c1e5959\nBenefits:\nAbout the Role:\nTriunity Software is looking for a talented Full Stack Java Engineer to join their growing\nteam in Ontario, ON. This is an exciting opportunity to work on cutting-edge software\nsolutions, contributing to both front-end and back-end development in a collaborative,\ninnovation-driven environment. If you're passionate about building scalable, high-quality\napplications, we want to hear from you!\nResponsibilities:\nRequirements:\n\nExperience with relational and/or NoSQL databases (MySQL, PostgreSQL,\nMongoDB)\nFamiliarity with cloud platforms (AWS, Azure, or GCP) and containerization\ntools (Docker, Kubernetes)\nExperience with version control systems, particularly Git\nStrong problem-solving skills and ability to work independently in a fast-paced\nenvironment\nExcellent communication and teamwork skills\nAbout Us\nTriunity Culture\nAt Triunity you can expect\nChallenging & Friendly\nWork on new edge technologies & tools\nWork with industry experts\nCompensation: $100,000.00 - $110,000.00 per year\nTriunity is a Product Development, Staff Augmentation, and Consulting Services\ncompany providing solutions and services in North America. We provide IT services and\ntechnology solutions to various business verticals like Healthcare, Pharma, Banking,\nFinance, etc. Our goal is to develop a long-term partnership with businesses and help\nthem get a competitive advantage by providing IT infrastructure and software platforms.\nLead by experts in the IT industry with a proven record of delivering software solutions,\nconsulting, and staffing services, we have expertise in fulfilling client needs in terms of\ncustomized business solutions as well as IT consulting. At Triunity, we always try to bring\nthe right mix of skills, technologies, and experts together which helps our clients to stay\nahead in the competition. Our goal is to make our clients empower with cutting-edge\ntechnologies and take care of all their IT needs so they can focus more on their core\nbusiness.\nOur core value is our people and our teams . We believe the real mantra of success is\nlike minded people with right mix of technical and analytical skills. Our strength lies in\nbringing right set of people and delivering work as a team. Be it expert or intern Triunity\nalways always value its own people and give them platform to excel in their career.\n\nSolving complex client problems and delivering solutions\nWorking on projects lasting from six months to several years\nCareers & Growth Model\nAt Triunity people are motivated by the complexity and challenges they face when\nworking on client projects . We always motivate our people to keep learning new\ntechnologies and also give them platform where they can get chance to show their\ntechnical and analytical skills . We help our people in adding latest technologies ,tools,\nmethodologies and certifications to their resume by arranging trainings , seminars and\nknowledge sharing sessions.",
+  "posting": {
+    "title": "Full Stack Java Engineer",
+    "company": "Triunity Software",
+    "location": "Ontario, ON",
+    "remote_status": "unspecified",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Spring MVC",
+      "React, Angular, or Vue.js",
+      "RESTful API design",
+      "Microservices architecture",
+      "Relational and/or NoSQL databases, including MySQL, PostgreSQL, or MongoDB",
+      "Cloud platforms: AWS, Azure, or GCP",
+      "Containerization tools: Docker or Kubernetes",
+      "Git",
+      "Problem-solving",
+      "Communication and teamwork"
+    ],
+    "preferred_skills": [],
+    "experience_level": null,
+    "education": [],
+    "salary": {
+      "minimum": 100000,
+      "maximum": 110000,
+      "currency": null,
+      "period": "per year",
+      "source_text": "Compensation: $100,000.00 - $110,000.00 per year"
+    },
+    "responsibilities": [
+      "Design, develop, and maintain full stack applications using Java and modern front-end frameworks",
+      "Build and optimize RESTful APIs and microservices for scalable backend systems",
+      "Collaborate with product managers, designers, and QA engineers",
+      "Write clean, maintainable, and well-documented code following best practices",
+      "Participate in code reviews, technical discussions, and Agile/Scrum ceremonies",
+      "Troubleshoot, debug, and resolve application issues across the full stack",
+      "Contribute to the continuous improvement of development processes and CI/CD pipelines"
+    ],
+    "interview_process": [],
+    "technical_assessments": [],
+    "competencies": [
+      "Ability to work independently in a fast-paced environment",
+      "Strong problem-solving skills",
+      "Excellent communication and teamwork skills",
+      "Collaborative, innovation-driven approach"
+    ]
+  }
+}

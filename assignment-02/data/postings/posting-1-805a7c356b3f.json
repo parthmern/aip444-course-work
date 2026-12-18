@@ -1,0 +1,71 @@
+{
+  "slug": "posting-1-805a7c356b3f",
+  "source_sha256": "805a7c356b3f64f801dc7b24a20bb9567918b15c11ce41cffdf85ba8a9033bc1",
+  "extraction_version": "posting-v1",
+  "extracted_at": "2026-12-12T02:19:42.569Z",
+  "raw_text": "Software Engineer I (Full Stack)\nDesign, develop, test and deliver full-stack application features using modern\nengineering practices and established architecture standards.\nLocation: Toronto, Ontario · Office Focused\nWork Location:\nToronto, Ontario, Canada\nHours:\n37.5\nLine of Business:\nTechnology Solutions\nPay Details:\n$69,700 - $98,400 CAD\nTD is committed to providing fair and equitable compensation opportunities to all\ncolleagues. Growth opportunities and skill development are defining features of the\ncolleague experience at TD. Our compensation policies and practices have been\ndesigned to allow colleagues to progress through the salary range over time as they\nprogress in their role. The base pay actually offered may vary based upon the\ncandidate's skills and experience, job-related knowledge, geographic location, and other\nspecific business and organizational needs.\nAs a candidate, you are encouraged to ask compensation related questions and have an\nopen dialogue with your recruiter who can provide you more specific details for this role.\nJob Description:\nWe are looking for a Full Stack Software Engineer to join our engineering team and help\ndesign, build and support secure, scalable and resilient applications in Credit Decisions.\nIn this role, you will work across the full software development lifecycle, developing front-\nend and back-end solutions, APIs and integrations while collaborating with product,\nbusiness and technology partners. You will independently deliver moderately complex\nfeatures, contribute to technical design and code quality, and support applications\nthrough testing, deployment and production.\nKey Accountabilities\n\nDevelop and integrate RESTful APIs, microservices, front-end components and\ndatabase solutions aligned with business and technical requirements.\nProduce secure, reliable, maintainable and well-tested code, including unit and\nintegration testing, peer code reviews and defect resolution.\nParticipate in technical design, solution analysis and estimation, identifying\ntechnical risks, dependencies and pragmatic solutions.\nSupport CI/CD, deployment and production readiness, including troubleshooting\napplication and integration issues using logs, metrics and monitoring tools.\nInvestigate production incidents, perform root-cause analysis and contribute to\npreventative and long-term corrective solutions.\nCollaborate with cross-functional Agile teams and technology partners to deliver\nsolutions that meet quality, performance, security and time-to-market objectives.\nFollow TD engineering, security, risk and technology standards while\ncontributing to continuous improvement, knowledge sharing and engineering\nbest practices.\nStay current with emerging technologies and use modern development\ncapabilities, including AI-assisted development tools, responsibly to improve\nengineering productivity and quality.\nUndergraduate degree or technical qualification in Computer Science, Software\nEngineering or a related discipline, or equivalent relevant experience.\n3+ years of full-stack software development experience in an enterprise\nenvironment.\nStrong hands-on experience with Java, Spring/Spring Boot, RESTful APIs,\nmicroservices and Angular/TypeScript.\nExperience with SQL and relational databases, including DB2, Oracle,\nPostgreSQL and/or MySQL.\nExperience with Git/GitHub or Bitbucket, CI/CD pipelines, automated testing\nand DevOps practices.\nExperience working within Agile delivery models, such as Scrum or Kanban.\nUnderstanding of secure coding, application security, performance, scalability,\nresiliency and production troubleshooting.\nRequired Experience\n\nExperience using AI-assisted development tools, such as GitHub Copilot,\nClaude or equivalent.\nStrong analytical, problem-solving and communication skills, with demonstrated\nownership, accountability and ability to deliver features independently within a\ncross-functional team.\nExperience with NoSQL databases, such as MongoDB or Cosmos DB.\nExperience with cloud or cloud-native application development.\nExperience supporting production applications, incident investigation and post-\ndeployment validation.\nExperience in banking, financial services, credit platforms or credit decisioning.\nExperience contributing to technical design discussions, peer code reviews,\nknowledge sharing and continuous improvement.\nExperience providing technical guidance or mentoring to other developers.\nPreferred Experience\nWho We Are:\nTD is one of the world's leading global financial institutions and is the fifth largest bank in\nNorth America by branches/stores. Every day, we strive to make every interaction,\nproduct, and experience remarkably human and refreshingly simple for over 27 million\nhouseholds and businesses in Canada, the United States and around the world. More\nthan 95,000 TD colleagues bring their skills, talent, and creativity to foster deeper\nrelationships, ensure disciplined execution, and build a simpler, faster banking\nexperience. TD is deeply committed to being a leader in client experience, that is why we\nbelieve that all colleagues, no matter where they work, are client facing. Together, we are\nreimagining what banking can be for our clients, colleagues and communities.\nOur Total Rewards Package\nOur Total Rewards package reflects the investments we make in our colleagues to help\nthem and their families achieve their financial, physical, and mental well-being goals.\nTotal Rewards at TD includes a base salary, variable compensation, and several other\nkey plans such as health and well-being benefits, savings and retirement programs, paid\ntime off, banking benefits and discounts, career development, and reward and\nrecognition programs. Learn more\n\nAdditional Information:\nWe’re delighted that you’re considering building a career with TD. Through regular\ndevelopment conversations, training programs, and a competitive benefits plan, we’re\ncommitted to providing the support our colleagues need to thrive both at work and at\nhome.\nPlease be advised that this job opportunity is subject to provincial regulation for\nemployment purposes. It is imperative to acknowledge that each province or territory\nwithin the jurisdiction of Canada may have its own set of regulations, requirements.\nColleague Development\nIf you’re interested in a specific career path or are looking to build certain skills, we want\nto help you succeed. You’ll have regular career, development, and performance\nconversations with your manager, as well as access to an online learning platform and a\nvariety of mentoring programs to help you unlock future opportunities.\nIf you’re passionate about helping clients and building deep, lasting relationships, TD\noffers diverse career paths where you can grow your expertise and make a meaningful\nimpact.\nWe're committed to your success and foster a respectful workplace where diverse\nperspectives are valued, everyone has fair opportunities to grow, and you can unlock\nyour full potential to achieve your career goals. Here at TD, we hire and develop the\nbest.\nTraining & Onboarding\nWe will provide training and onboarding sessions to ensure that you’ve got everything\nyou need to succeed in your new role.\nInterview Process\nWe’ll reach out to candidates of interest to schedule an interview. We do our best to\ncommunicate outcomes to all applicants by email or phone call.\nAccommodation\nYour accessibility is important to us. Please let us know if you’d like accommodations\n(including accessible meeting rooms, captioning for virtual interviews, etc.) to help us\nremove barriers so that you can participate throughout the interview process.\n\nWe look forward to hearing from you!\nLanguage Requirement (Quebec only):\nSans Objet",
+  "posting": {
+    "title": "Software Engineer I (Full Stack)",
+    "company": "TD",
+    "location": "Toronto, Ontario, Canada",
+    "remote_status": "onsite",
+    "required_skills": [
+      "Java",
+      "Spring/Spring Boot",
+      "RESTful APIs",
+      "Microservices",
+      "Angular/TypeScript",
+      "SQL and relational databases (DB2, Oracle, PostgreSQL and/or MySQL)",
+      "Git/GitHub or Bitbucket",
+      "CI/CD pipelines",
+      "Automated testing",
+      "DevOps practices",
+      "Agile delivery models, such as Scrum or Kanban",
+      "Secure coding and application security",
+      "Performance, scalability, resiliency, and production troubleshooting",
+      "AI-assisted development tools, such as GitHub Copilot, Claude, or equivalent"
+    ],
+    "preferred_skills": [
+      "NoSQL databases, such as MongoDB or Cosmos DB",
+      "Cloud or cloud-native application development",
+      "Production application support, incident investigation, and post-deployment validation",
+      "Banking, financial services, credit platforms, or credit decisioning",
+      "Technical design discussions, peer code reviews, knowledge sharing, and continuous improvement",
+      "Technical guidance or mentoring"
+    ],
+    "experience_level": "3+ years of full-stack software development experience in an enterprise environment",
+    "education": [
+      "Undergraduate degree or technical qualification in Computer Science, Software Engineering, or a related discipline, or equivalent relevant experience"
+    ],
+    "salary": {
+      "minimum": 69700,
+      "maximum": 98400,
+      "currency": "CAD",
+      "period": null,
+      "source_text": "$69,700 - $98,400 CAD"
+    },
+    "responsibilities": [
+      "Design, develop, test, and deliver full-stack application features using modern engineering practices and established architecture standards.",
+      "Design, build, and support secure, scalable, and resilient applications in Credit Decisions.",
+      "Develop and integrate RESTful APIs, microservices, front-end components, and database solutions aligned with business and technical requirements.",
+      "Produce secure, reliable, maintainable, and well-tested code, including unit and integration testing, peer code reviews, and defect resolution.",
+      "Participate in technical design, solution analysis, and estimation, identifying technical risks, dependencies, and pragmatic solutions.",
+      "Support CI/CD, deployment, and production readiness, including troubleshooting application and integration issues using logs, metrics, and monitoring tools.",
+      "Investigate production incidents, perform root-cause analysis, and contribute to preventative and long-term corrective solutions.",
+      "Collaborate with cross-functional Agile teams and technology partners to deliver solutions meeting quality, performance, security, and time-to-market objectives.",
+      "Follow TD engineering, security, risk, and technology standards while contributing to continuous improvement, knowledge sharing, and engineering best practices.",
+      "Stay current with emerging technologies and use modern development capabilities, including AI-assisted development tools, responsibly to improve engineering productivity and quality."
+    ],
+    "interview_process": [
+      "Candidates of interest will be contacted to schedule an interview.",
+      "The company aims to communicate outcomes to applicants by email or phone."
+    ],
+    "technical_assessments": [],
+    "competencies": [
+      "Analytical and problem-solving skills",
+      "Communication",
+      "Ownership and accountability",
+      "Ability to deliver features independently within a cross-functional team"
+    ]
+  }
+}
